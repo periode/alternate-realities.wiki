@@ -5,7 +5,7 @@
 
 **[READINGS](https://github.com/pierredepaz/alternate-realities/wiki/Readings)**
 
-**[SCHEDULE](https://github.com/pierredepaz/alternate-realities/wiki/Workshops)**
+**[WORKSHOPS](https://github.com/pierredepaz/alternate-realities/wiki/Workshops)**
 
 **[CLASS BLOGS](https://github.com/pierredepaz/alternate-realities/wiki/Blogs)**
 
@@ -13,7 +13,7 @@
 
 **[VR PROJECTS](https://github.com/pierredepaz/alternate-realities/wiki/Inspiration)**
 
-**[WORKSHOP NOTES](https://github.com/pierredepaz/alternate-realities/wiki/Notes)**
+**[NOTES](https://github.com/pierredepaz/alternate-realities/wiki/Notes)**
 
 ***
 

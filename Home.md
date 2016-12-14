@@ -5,7 +5,7 @@
 
 **[READINGS](https://github.com/pierredepaz/alternate-realities/wiki/Readings)**
 
-**[SCHEDULE](https://github.com/pierredepaz/alternate-realities/wiki/Workshop-Schedule)**
+**[SCHEDULE](https://github.com/pierredepaz/alternate-realities/wiki/Workshops)**
 
 **[CLASS BLOGS](https://github.com/pierredepaz/alternate-realities/wiki/Blogs)**
 

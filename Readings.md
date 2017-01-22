@@ -22,109 +22,119 @@
 ### Week 1 - 01/24
 #### Introduction
 
-* 
+* [David Byrne On Not Being Afraid To Fail](https://thecreativeindependent.com/people/david-byrne-on-not-being-afraid-to-fail/), Bradon Stosuy, thecreativeindependent.com, 2017.
 
 ---
 
 ### Week 2 - 01/31
 #### Environment
 
-* 
+* [Responsive Environments](https://github.com/pierredepaz/alternate-realities/pdf/krueger.pdf), Myron Krueger, University of Wisconsin, 1977.
+* Hamlet On The Holodeck, Janet Murray, MIT Press, 1998, Chap. 3 & 4.
 
 ---
 
 ### Week 3 - 02/07
 #### Interaction
 
-* 
+
+* [The Poetics of Interactivity](http://www.immersence.com/publications/2003/2003-Mmorse-full.html), Margaret Morse, in Women,  Art and Technology, MIT Press, 2003.
+* [Aesthetics of Interaction in Digital Art](https://github.com/pierredepaz/alternate-realities/pdf/kwasteck.pdf), Katja Kwastek, MIT Press, 2013, Chap TBD.
 
 ---
 
 ### Week 4 - 02/14
 #### Vive
 
-* 
+* none
 
 ---
 
 ### Week 5 - 02/21
 #### Interface
 
-* 
+* [The Humane Representation of Thought](http://worrydream.com/TheHumaneRepresentationOfThought/note.html), Brett Victor, worrydream.com, 2014.
 
 ---
 
 ### Week 6 - 02/28
 #### External Assets
 
-* 
+* [In Praise of Shadows](https://github.com/pierredepaz/alternate-realities/pdf/tanizaki.pdf), Junichiro Tanizaki, Leete's Island Books, 1977.
 
 ---
 
 ### Week 7 - 03/07
 #### Presentations
 
-* 
+* none
 
 ---
 
 ### Week 8 - 03/14
 #### Design Document
 
-* 
+* [The Anatomy of a Design Document](http://www.gamasutra.com/view/feature/131791/the_anatomy_of_a_design_document_.php?print=1), Tim Ryan, gamasutra.com, 1999.
 
 ---
 
 ### Week 9 - 03/21
 #### Spring Break
 
-* 
+* Fictions, José-Luis Borges, Penguin, 2000.
 
 ---
 
 ### Week 10 - 03/28
 #### Social Reality
 
-* 
+* [Lessons from Building Social Experiences in VR](https://code.facebook.com/posts/1749617585290346/lessons-from-building-social-experiences-in-vr/), Michael Booth, 2016.
+* [On Face-Work: An Analysis of Ritual Elements in Social Interactions](https://github.com/pierredepaz/alternate-realities/pdf/tanizaki.pdf) in Interaction Ritual, Erving Goffman, Pantheon Books, 2003.
+* [Why VR Isn’t Going to Further Isolate Us Like Your Parents Think It Will](https://virtualrealitypop.com/why-vr-isnt-going-to-further-isolate-us-like-your-parents-think-it-will-4a0fae73f707#.m0ieytwex), Shawn Kilmer, 2016.
 
 ---
 
 ### Week 11 - 04/04
 #### Spatial Fictions
 
-* 
+* Invisible Cities, Italo Calvino, Harcourt, 1978.
+* Video Game Spaces: Image, Play and Structure in 3D Worlds, Michael Nitsche, MIT Press, 2008. Chap TBD
+* [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
 
 ---
 
 ### Week 12 - 04/11
 #### Sound Design
 
-* 
+* [The Harmonics Of Interaction](http://www.davidrokeby.com/harm.html), David Rokeby, MUSICWORKS 46: Sound and Movement, 1990.
+* [Game Sound: An Introduction to the History, Theory and Practice of Video game Music and Sound Design](https://github.com/pierredepaz/alternate-realities/pdf/collins.pdf), Karen Collins, MIT Press, 2008, Chap. 7.
 
 ---
 
 ### Week 13 - 04/18
-#### Media
+#### Milestone Presentations
 
-* 
+* none
 
 ---
 
 ### Week 14 - 04/25
-#### User-testing
+#### Media
 
-* 
+* Amusing Ourselves to Death, Neil Postman, Penguin Books , 1985, Introduction.
+* [Can VR Bridge the Culture Gap & Counter Cultural Indoctrination?](http://voicesofvr.com/473-can-vr-bridge-the-culture-gap-counter-cultural-indoctrination/), Brian Sharp, voicesofvr.com, 2016.
 
 ---
 
 ### Week 15 - 05/02
 #### Light
 
-* 
+* [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
+* [The Bauhaus Theater: Oskar Schlemmer](https://github.com/pierredepaz/alternate-realities/pdf/bauhaus.pdf), Samela Nikolic, UDK Brojevi, 2014.
 
 ---
 
 ### Week 15 - 05/09
 #### Final
 
-* 
+* none

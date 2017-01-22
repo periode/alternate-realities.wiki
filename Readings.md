@@ -29,7 +29,7 @@
 ### Week 2 - 01/31
 #### Environment
 
-* [Responsive Environments](https://github.com/pierredepaz/alternate-realities/pdf/krueger.pdf), Myron Krueger, University of Wisconsin, 1977.
+* [Responsive Environments](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/krueger.pdf), Myron Krueger, University of Wisconsin, 1977.
 * Hamlet On The Holodeck, Janet Murray, MIT Press, 1998, Chap. 3 & 4.
 
 ---
@@ -39,7 +39,7 @@
 
 
 * [The Poetics of Interactivity](http://www.immersence.com/publications/2003/2003-Mmorse-full.html), Margaret Morse, in Women,  Art and Technology, MIT Press, 2003.
-* [Aesthetics of Interaction in Digital Art](https://github.com/pierredepaz/alternate-realities/pdf/kwasteck.pdf), Katja Kwastek, MIT Press, 2013, Chap TBD.
+* [Aesthetics of Interaction in Digital Art](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/kwasteck.pdf), Katja Kwastek, MIT Press, 2013, Chap TBD.
 
 ---
 
@@ -60,7 +60,7 @@
 ### Week 6 - 02/28
 #### External Assets
 
-* [In Praise of Shadows](https://github.com/pierredepaz/alternate-realities/pdf/tanizaki.pdf), Junichiro Tanizaki, Leete's Island Books, 1977.
+* [In Praise of Shadows](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/tanizaki.pdf), Junichiro Tanizaki, Leete's Island Books, 1977.
 
 ---
 
@@ -89,7 +89,7 @@
 #### Social Reality
 
 * [Lessons from Building Social Experiences in VR](https://code.facebook.com/posts/1749617585290346/lessons-from-building-social-experiences-in-vr/), Michael Booth, 2016.
-* [On Face-Work: An Analysis of Ritual Elements in Social Interactions](https://github.com/pierredepaz/alternate-realities/pdf/tanizaki.pdf) in Interaction Ritual, Erving Goffman, Pantheon Books, 2003.
+* [On Face-Work: An Analysis of Ritual Elements in Social Interactions](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/tanizaki.pdf) in Interaction Ritual, Erving Goffman, Pantheon Books, 2003.
 * [Why VR Isn’t Going to Further Isolate Us Like Your Parents Think It Will](https://virtualrealitypop.com/why-vr-isnt-going-to-further-isolate-us-like-your-parents-think-it-will-4a0fae73f707#.m0ieytwex), Shawn Kilmer, 2016.
 
 ---
@@ -107,7 +107,7 @@
 #### Sound Design
 
 * [The Harmonics Of Interaction](http://www.davidrokeby.com/harm.html), David Rokeby, MUSICWORKS 46: Sound and Movement, 1990.
-* [Game Sound: An Introduction to the History, Theory and Practice of Video game Music and Sound Design](https://github.com/pierredepaz/alternate-realities/pdf/collins.pdf), Karen Collins, MIT Press, 2008, Chap. 7.
+* [Game Sound: An Introduction to the History, Theory and Practice of Video game Music and Sound Design](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/collins.pdf), Karen Collins, MIT Press, 2008, Chap. 7.
 
 ---
 
@@ -130,7 +130,7 @@
 #### Light
 
 * [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
-* [The Bauhaus Theater: Oskar Schlemmer](https://github.com/pierredepaz/alternate-realities/pdf/bauhaus.pdf), Samela Nikolic, UDK Brojevi, 2014.
+* [The Bauhaus Theater: Oskar Schlemmer](https://github.com/pierredepaz/alternate-realities/pdf/tree/master/assets/bauhaus.pdf), Samela Nikolic, UDK Brojevi, 2014.
 
 ---
 

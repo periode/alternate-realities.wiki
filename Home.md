@@ -1,7 +1,7 @@
 # Welcome to the Alternate Realities wiki!
 
 
-**[SYLLABUS](http://pierredepaz.net/teaching/politics-of-code/PoliticsOfCode_Syllabus_2016.pdf)**
+**[SYLLABUS]()**
 
 **[READINGS](https://github.com/pierredepaz/alternate-realities/wiki/Readings)**
 
@@ -9,7 +9,7 @@
 
 **[CLASS BLOGS](https://github.com/pierredepaz/alternate-realities/wiki/Blogs)**
 
-**[TECHNICAL RESOURCES](https://github.com/pierredepaz/politics-of-code/wiki/Technical)**
+**[TECHNICAL RESOURCES](https://github.com/pierredepaz/alternate-realities/wiki/Technical)**
 
 **[VR PROJECTS](https://github.com/pierredepaz/alternate-realities/wiki/Inspiration)**
 

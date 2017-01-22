@@ -1,4 +1,3 @@
-## INSPIRATION
 
 * [First Look: Artist's VR](https://play.google.com/store/apps/details?id=com.eevo.mobile.android.newmuseum&hl=en), an app showcasing the eponymous exhibition at the New Museum.
 

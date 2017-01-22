@@ -13,4 +13,4 @@
 
 ### Sound
 
-* [leSounds for the Impossib](https://killscreen.com/articles/robin-arnott-designing-impossible-soundscapes-antichamber/)
+* [Sounds for the Impossible](https://killscreen.com/articles/robin-arnott-designing-impossible-soundscapes-antichamber/)

@@ -16,3 +16,5 @@
 * [Out Of Body Experience Clinic](https://www.youtube.com/watch?v=lfP0AL73s5M)
 * [n=7](http://rossin.co/index.php/project/)
 * [nespole();](https://vimeo.com/145549577)
+* [Call Me Refugee](http://www.magdalenakovarik.com/#/callmerefugee/)
+* [Resound](http://sethkranzler.com/resound/)

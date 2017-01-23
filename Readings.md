@@ -82,6 +82,7 @@
 #### Spring Break
 
 * Fictions, José-Luis Borges, Penguin, 2000.
+* Invisible Cities, Italo Calvino, Harcourt, 1978.
 
 ---
 
@@ -89,7 +90,7 @@
 #### Social Reality
 
 * [Lessons from Building Social Experiences in VR](https://code.facebook.com/posts/1749617585290346/lessons-from-building-social-experiences-in-vr/), Michael Booth, 2016.
-* [On Face-Work: An Analysis of Ritual Elements in Social Interactions](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/tanizaki.pdf) in Interaction Ritual, Erving Goffman, Pantheon Books, 2003.
+* [On Face-Work: An Analysis of Ritual Elements in Social Interactions](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/goffman.pdf) in Interaction Ritual, Erving Goffman, Pantheon Books, 2003.
 * [Why VR Isn’t Going to Further Isolate Us Like Your Parents Think It Will](https://virtualrealitypop.com/why-vr-isnt-going-to-further-isolate-us-like-your-parents-think-it-will-4a0fae73f707#.m0ieytwex), Shawn Kilmer, 2016.
 
 ---
@@ -97,8 +98,8 @@
 ### Week 11 - 04/04
 #### Spatial Fictions
 
-* Invisible Cities, Italo Calvino, Harcourt, 1978.
-* Video Game Spaces: Image, Play and Structure in 3D Worlds, Michael Nitsche, MIT Press, 2008. Chap TBD
+
+* Video Game Spaces: Image, Play and Structure in 3D Worlds, Michael Nitsche, MIT Press, 2008. Chap 10 & 11.
 * [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
 
 ---
@@ -107,7 +108,8 @@
 #### Sound Design
 
 * [The Harmonics Of Interaction](http://www.davidrokeby.com/harm.html), David Rokeby, MUSICWORKS 46: Sound and Movement, 1990.
-* [Game Sound: An Introduction to the History, Theory and Practice of Video game Music and Sound Design](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/collins.pdf), Karen Collins, MIT Press, 2008, Chap. 7.
+* [Implications of Interactivity: What Does it Mean for
+Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/collins.pdf), Karen Collins, The Oxford Handbook of New Audiovisual Aesthetics, 2013.
 
 ---
 

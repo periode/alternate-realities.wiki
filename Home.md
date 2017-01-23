@@ -1,7 +1,7 @@
 # Welcome to the Alternate Realities wiki!
 
 
-**[SYLLABUS]()**
+**[SYLLABUS](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/syllabus.pdf)**
 
 **[READINGS](https://github.com/pierredepaz/alternate-realities/wiki/Readings)**
 

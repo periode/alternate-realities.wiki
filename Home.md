@@ -11,7 +11,7 @@
 
 **[TECHNICAL RESOURCES](https://github.com/pierredepaz/alternate-realities/wiki/Technical)**
 
-**[VR PROJECTS](https://github.com/pierredepaz/alternate-realities/wiki/Inspiration)**
+**[INSPIRATION](https://github.com/pierredepaz/alternate-realities/wiki/Inspiration)**
 
 **[NOTES](https://github.com/pierredepaz/alternate-realities/wiki/Notes)**
 

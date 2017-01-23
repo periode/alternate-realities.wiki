@@ -5,8 +5,8 @@
 * [Week 4](#week-4---0216) - Vive SDK
 * [Week 5](#week-5---0223) - UI
 * [Week 6](#week-6---0301) - External Assets
-* [Week 7](#week-7---0308) - Work Session
-* [Week 8](#week-8---0315) - Design Document
+* [Week 7](#week-7---0308) - Design Document
+* [Week 8](#week-8---0315) - Midterm
 * [Week 9](#week-9---0322) - Break
 * [Week 10](#week-10---0330) - Photon Networking 1
 * [Week 11](#week-11---0406) - Photon Networking 2

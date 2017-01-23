@@ -5,8 +5,8 @@
 * [Week 4](#week-4---0214) - Vive
 * [Week 5](#week-5---0221) - User Interface
 * [Week 6](#week-6---0228) - External Assets
-* [Week 7](#week-7---0307) - Presentations
-* [Week 8](#week-8---0314) - Design Document
+* [Week 7](#week-7---0307) - Design Document
+* [Week 8](#week-8---0314) - Midterm
 * [Week 9](#week-9---0321) - Break
 * [Week 10](#week-10---0328) - Social Reality
 * [Week 11](#week-11---0404) - Spatial Fiction
@@ -65,16 +65,16 @@
 ---
 
 ### Week 7 - 03/07
-#### Presentations
+#### Design Document
 
-* none
+* [The Anatomy of a Design Document](http://www.gamasutra.com/view/feature/131791/the_anatomy_of_a_design_document_.php?print=1), Tim Ryan, gamasutra.com, 1999.
 
 ---
 
 ### Week 8 - 03/14
-#### Design Document
+#### Midterm
 
-* [The Anatomy of a Design Document](http://www.gamasutra.com/view/feature/131791/the_anatomy_of_a_design_document_.php?print=1), Tim Ryan, gamasutra.com, 1999.
+* none
 
 ---
 

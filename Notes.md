@@ -3,6 +3,7 @@
 1. [Installing Unity](#unity)
 2. [Building for Android](#android)
 3. [Building for iOS](#ios)
+4. [Build Settings in Unity](#settings)
 
 ***
 
@@ -32,8 +33,25 @@
 
 # iOS
 
-1. Download and install [XCode](https://developer.apple.com/xcode/), which will allow Unity to communicate to your iPhone.
+1. Download and install [XCode](https://developer.apple.com/xcode/), which will allow Unity to communicate to your iPhone. Sign in to XCode with your Apple ID, which should be linked to a Personal Developer Account.
 
 2. Done!
 
 3. Just kidding. Once you build a project with Unity, Unity will generate an XCode project folder. You will then need to open the `.xproj` file, which should automatically open in XCode. In XCode, press the Play button at the top left, with your iPhone tethered and the VR app should launch on the device.
+
+
+# Settings
+
+1. Now that we've installed all necessary software in order to build on Android or Unity, there are a few settings we need to look at before launching the build.In Unity, select **File > Build Settings**.
+
+2. In the bottom left list, select the platform you want to build for (Android, iOS, Desktop), and click on **Switch Platforms**. The current platform is the one with the Unity Logo next to it. It might take some time to switch from one platform to another, as assets get converted to the appropriate format.
+
+3. Then, click on **Player Settings**. At the very top, change *Company Name* and *Product Name* to something unique (i.e., not *Google* and *Youtube* -you could pick, for example *AltReal2017* and *FirstTest*). This will only be public if you decide to put your VR app on the Play Store or on the App Store.
+
+4. Click on **Resolution and Presentation** to expand that menu. Under the section **Orientation > Default Orientation**, select **Landscape Left** from the dropdown menu.
+
+5. In **Other Settings**, change the **Bundle Identifier** so that it matches the Company Name and Product Name that you've chosen at the beginning (which would be, in our case, *com.AltReal2017.FirstTest*).
+
+5b. For Android, set the **Minimum API Level** to **19** (Android 4.4 KitKat) or **Target Minimum iOS Version** to **7.0**.
+
+6. Done! Click Build and Run.

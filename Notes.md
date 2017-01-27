@@ -52,6 +52,6 @@
 
 5. In **Other Settings**, change the **Bundle Identifier** so that it matches the Company Name and Product Name that you've chosen at the beginning (which would be, in our case, *com.AltReal2017.FirstTest*).
 
-5b. For Android, set the **Minimum API Level** to **19** (Android 4.4 KitKat) or **Target Minimum iOS Version** to **7.0**.
+6. For Android, set the **Minimum API Level** to **19** (Android 4.4 KitKat). For iOS, set **Target Minimum iOS Version** to **7.0**.
 
-6. Done! Click Build and Run.
+7. Done! Click Build and Run.

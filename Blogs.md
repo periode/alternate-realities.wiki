@@ -2,4 +2,5 @@
 
 Please edit this document, by clicking the edit button at the top right corner, and add your blog URL.
 
+* [Alexandru Grigoras](https://grigoras-alexandru.ga/blog)
 * [Your name](your link)

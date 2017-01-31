@@ -7,4 +7,4 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * [Batu Aytemiz] (https://batuthinks.wordpress.com/)
 * [Koh Terai] (http://www.kohterai.com/blog)
 * [Nick White] (https://njw275.wordpress.com/)
-* [Your name](your link)
+* [Jennifer Huang](https://wp.nyu.edu/realities/)

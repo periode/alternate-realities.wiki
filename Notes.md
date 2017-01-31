@@ -15,6 +15,7 @@
 
 ![Unity Components Installation](https://github.com/pierredepaz/alternate-realities/blob/master/assets/img/unity_modules.png)
 
+3. Download the Cardboard SDK from [here](pierredepaz.net/data/cardboardSDK.unitypackage)
 
 # Android
 

@@ -5,6 +5,8 @@
 
 **[READINGS](https://github.com/pierredepaz/alternate-realities/wiki/Readings)**
 
+**[LECTURES](https://github.com/pierredepaz/alternate-realities/wiki/Lectures)**
+
 **[WORKSHOPS](https://github.com/pierredepaz/alternate-realities/wiki/Workshops)**
 
 **[CLASS BLOGS](https://github.com/pierredepaz/alternate-realities/wiki/Blogs)**
@@ -19,7 +21,7 @@
 
 ### Guidelines for project submissions:
 
-Project Submissions (per person):
+Project Submissions (per group):
 
 * Send me (pierre.depaz@nyu.edu) a .zip file of your Unity project folder.
 

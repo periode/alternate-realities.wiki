@@ -9,3 +9,4 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * [Nick White] (https://njw275.wordpress.com/)
 * [Jennifer Huang](https://wp.nyu.edu/realities/)
 * [Nicole] (http://whataboutlife.hosting.nyu.edu/)
+* [Dhia Fani](https://dhiafani.wordpress.com/)

@@ -38,8 +38,8 @@
 #### Interaction
 
 
-* [The Poetics of Interactivity](http://www.immersence.com/publications/2003/2003-Mmorse-full.html), Margaret Morse, in Women,  Art and Technology, MIT Press, 2003, Chap. 4, sections *Actors*, *Space* and *Time*.
-* [Aesthetics of Interaction in Digital Art](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/kwasteck.pdf), Katja Kwastek, MIT Press, 2013, Chap TBD.
+* [The Poetics of Interactivity](http://www.immersence.com/publications/2003/2003-Mmorse-full.html), Margaret Morse, in Women,  Art and Technology, MIT Press, 2003.
+* [Aesthetics of Interaction in Digital Art](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/kwasteck.pdf), Katja Kwastek, MIT Press, 2013, Chap. 4, sections *Actors*, *Space* and *Time*.
 
 ---
 

@@ -11,3 +11,4 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * [Nicole] (http://whataboutlife.hosting.nyu.edu/)
 * [Dhia Fani](https://dhiafani.wordpress.com/)
 * [Adrienne Bailey] (https://adrienneinvr.wordpress.com/)
+* [Sugandha] (http://ss9140.mozello.com/blog/)

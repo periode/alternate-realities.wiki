@@ -44,7 +44,7 @@
 ---
 
 ### Week 4 - 02/14
-#### Vive
+#### Project #1 - Vive
 
 * none
 
@@ -53,7 +53,8 @@
 ### Week 5 - 02/21
 #### Interface
 
-* [The Humane Representation of Thought](http://worrydream.com/TheHumaneRepresentationOfThought/note.html), Brett Victor, worrydream.com, 2014.
+* [The Humane Representation of Thought](https://vimeo.com/115154289), Brett Victor, worrydream.com, 2014.
+* [Validating Test Chambers to Study Communication Mechanics](https://dl.acm.org/citation.cfm?id=2810302), Deepika Vaddi, CHI Play 2015.
 
 ---
 

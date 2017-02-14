@@ -12,3 +12,4 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * [Dhia Fani](https://dhiafani.wordpress.com/)
 * [Adrienne Bailey] (https://adrienneinvr.wordpress.com/)
 * [Sugandha] (http://sugandha.mozello.com/blog/)
+* [Kate Howard] (https://katerosehoward.wordpress.com/)

@@ -61,7 +61,7 @@
 ### Week 6 - 02/28
 #### External Assets
 
-* [In Praise of Shadows](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/tanizaki.pdf), Junichiro Tanizaki, Leete's Island Books, 1977.
+* None
 
 ---
 

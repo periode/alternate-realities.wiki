@@ -54,7 +54,7 @@
 #### Interface
 
 * [The Humane Representation of Thought](https://vimeo.com/115154289), Brett Victor, worrydream.com, 2014.
-* [Validating Test Chambers to Study Communication Mechanics](https://dl.acm.org/citation.cfm?id=2810302), Deepika Vaddi, CHI Play 2015.
+* [What would a 3D operating System look like?](http://blog.leapmotion.com/truly-3d-operating-system-look-like/), Jody Medich, leapmotion.com, 2015.
 
 ---
 
@@ -91,6 +91,7 @@
 #### Social Reality
 
 * [Lessons from Building Social Experiences in VR](https://code.facebook.com/posts/1749617585290346/lessons-from-building-social-experiences-in-vr/), Michael Booth, 2016.
+* [Validating Test Chambers to Study Communication Mechanics](https://dl.acm.org/citation.cfm?id=2810302), Deepika Vaddi, CHI Play 2015.
 * [On Face-Work: An Analysis of Ritual Elements in Social Interactions](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/goffman.pdf) in Interaction Ritual, Erving Goffman, Pantheon Books, 2003.
 * [Why VR Isn’t Going to Further Isolate Us Like Your Parents Think It Will](https://virtualrealitypop.com/why-vr-isnt-going-to-further-isolate-us-like-your-parents-think-it-will-4a0fae73f707#.m0ieytwex), Shawn Kilmer, 2016.
 
@@ -98,7 +99,6 @@
 
 ### Week 11 - 04/04
 #### Spatial Fictions
-
 
 * Video Game Spaces: Image, Play and Structure in 3D Worlds, Michael Nitsche, MIT Press, 2008. Chap 10 & 11.
 * [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.

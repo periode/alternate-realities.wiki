@@ -55,7 +55,7 @@
 ---
 
 ### Week 6 - 03/01
-#### External Assets
+#### 3D Modelling - Controller API
 
 * 
 

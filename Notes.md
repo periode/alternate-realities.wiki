@@ -4,6 +4,7 @@
 2. [Building for Android](#android)
 3. [Building for iOS](#ios)
 4. [Build Settings in Unity](#settings)
+5. [Getting Started w/ HTC Vive](#vive)
 
 ***
 
@@ -56,3 +57,26 @@
 6. For Android, set the **Minimum API Level** to **19** (Android 4.4 KitKat). For iOS, set **Target Minimum iOS Version** to **7.0**.
 
 7. Done! Click Build and Run.
+
+
+# Vive
+
+These steps will get you through the basic requirements to run a Vive application, including running SteamVR, downloading the SDK and using the Vive prefab.
+
+0. Open the Steam application. On the Library window, click on VR at the top right. This initializes the SteamVR environment and lets you know if it can see/connect to the headset and controllers.
+
+1. Open a new project in Unity
+
+2. Open the Asset Store (Window > Asset Store) and search for **SteamVR**
+
+![SteamVR- Asset Store](https://github.com/pierredepaz/alternate-realities/blob/master/assets/img/assetstore.png)
+
+3. Click Download. Once the package is downloaded, it will ask you which parts you want to import. Select All.
+
+4. You should now have a **SteamVR** folder in your Assets folder.
+
+5. Go to SteamVR > Prefabs and drag the **CameraRig** prefab into the scene.
+
+![CameraRig Prefab](https://github.com/pierredepaz/alternate-realities/blob/master/assets/img/camerarig.png)
+
+6. Press Play, and you should be good to go!

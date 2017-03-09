@@ -11,9 +11,9 @@
 * [Week 10](#week-10---0328) - Social Reality
 * [Week 11](#week-11---0404) - Spatial Fiction
 * [Week 12](#week-12---0411) - Sound Design
-* [Week 13](#week-13---0418) - Playtest
-* [Week 14](#week-14---0425) - Virtual Media
-* [Week 15](#week-15---0502) - Light
+* [Week 13](#week-13---0418) - Staging/Light
+* [Week 14](#week-14---0425) - Milestones
+* [Week 15](#week-15---0502) - Virtual Media
 * [Week 16](#week-16---0509) - Final Presentation
 
 
@@ -118,25 +118,25 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 ---
 
 ### Week 13 - 04/18
-#### Milestone Presentations
+#### Staging/Light
+
+* * [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
+* [The Bauhaus Theater: Oskar Schlemmer](https://github.com/pierredepaz/alternate-realities/pdf/tree/master/assets/bauhaus.pdf), Samela Nikolic, UDK Brojevi, 2014.
+
+---
+
+### Week 14 - 04/25
+#### Milestones
 
 * none
 
 ---
 
-### Week 14 - 04/25
+### Week 15 - 05/02
 #### Media
 
 * Amusing Ourselves to Death, Neil Postman, Penguin Books , 1985, Introduction.
 * [Can VR Bridge the Culture Gap & Counter Cultural Indoctrination?](http://voicesofvr.com/473-can-vr-bridge-the-culture-gap-counter-cultural-indoctrination/), Brian Sharp, voicesofvr.com, 2016.
-
----
-
-### Week 15 - 05/02
-#### Light
-
-* [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
-* [The Bauhaus Theater: Oskar Schlemmer](https://github.com/pierredepaz/alternate-realities/pdf/tree/master/assets/bauhaus.pdf), Samela Nikolic, UDK Brojevi, 2014.
 
 ---
 

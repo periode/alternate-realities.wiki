@@ -86,7 +86,6 @@
 #### Spring Break
 
 * Fictions, José-Luis Borges, Penguin, 2000.
-* Invisible Cities, Italo Calvino, Harcourt, 1978.
 
 ---
 
@@ -103,7 +102,7 @@
 ### Week 11 - 04/04
 #### Spatial Fictions
 
-* Video Game Spaces: Image, Play and Structure in 3D Worlds, Michael Nitsche, MIT Press, 2008. Chap 10 & 11.
+* Invisible Cities, Italo Calvino, Harcourt, 1978.
 * [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
 
 ---

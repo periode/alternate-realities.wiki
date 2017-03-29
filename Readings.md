@@ -9,8 +9,8 @@
 * [Week 8](#week-8---0314) - Midterm
 * [Week 9](#week-9---0321) - Break
 * [Week 10](#week-10---0328) - Social Reality
-* [Week 11](#week-11---0404) - Sound Design
-* [Week 12](#week-12---0411) - Spatial Fiction
+* [Week 11](#week-11---0404) - Spatial Fiction
+* [Week 12](#week-12---0411) - Sound Design
 * [Week 13](#week-13---0418) - Staging/Light
 * [Week 14](#week-14---0425) - Milestones
 * [Week 15](#week-15---0502) - Virtual Media
@@ -100,19 +100,19 @@
 ---
 
 ### Week 11 - 04/04
-#### Sound Design
+#### Spatial Fiction
 
-* [The Harmonics Of Interaction](http://www.davidrokeby.com/harm.html), David Rokeby, MUSICWORKS 46: Sound and Movement, 1990.
-* [Implications of Interactivity: What Does it Mean for
-Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/collins.pdf), Karen Collins, The Oxford Handbook of New Audiovisual Aesthetics, 2013.
+* Invisible Cities, Italo Calvino, Harcourt, 1978.
+* [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
 
 ---
 
 ### Week 12 - 04/11
-#### Spatial Fiction / Alpha
+#### Sound Design / Alpha
 
-* Invisible Cities, Italo Calvino, Harcourt, 1978.
-* [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
+* [The Harmonics Of Interaction](http://www.davidrokeby.com/harm.html), David Rokeby, MUSICWORKS 46: Sound and Movement, 1990.
+* [Implications of Interactivity: What Does it Mean for
+Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/collins.pdf), Karen Collins, The Oxford Handbook of New Audiovisual Aesthetics, 2013.
 
 ---
 

@@ -5,6 +5,8 @@
 
 **[READINGS](https://github.com/pierredepaz/alternate-realities/wiki/Readings)**
 
+**[HOMEWORK](https://github.com/pierredepaz/alternate-realities/wiki/Homework)**
+
 **[LECTURES](https://github.com/pierredepaz/alternate-realities/wiki/Lectures)**
 
 **[WORKSHOPS](https://github.com/pierredepaz/alternate-realities/wiki/Workshops)**

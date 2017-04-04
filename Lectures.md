@@ -6,4 +6,5 @@
 * Week 4 - [Interface](https://docs.google.com/presentation/d/1GT7HIl4DN7yzG3iwuUC3jMaycbOOJKl7RitE6xJuLvI/edit?usp=sharing)
 * Week 5 - [Design Documents](https://docs.google.com/presentation/d/1AZuQAkD1n9PLzyvpn1RLsUL0NQcPn7PzjGinQp_-K5M/edit?usp=sharing)
 * Week 7 - [Social VR](https://docs.google.com/presentation/d/1XALJhRRynYCsT_YlyqWMGOrYnS6bywDaspeEIOqk-nQ/edit?usp=sharing)
+* Week 6 - Presentations
 * Week 8 - [Environmental Storytelling](https://docs.google.com/presentation/d/1HG62ta8IjLVjZURd6GMNJnZIWWbi2S0t5LCw1zaluZw/edit?usp=sharing)

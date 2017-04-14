@@ -120,7 +120,7 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 #### Dramaturgy
 
 * [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
-* [The Bauhaus Theater: Oskar Schlemmer](https://github.com/pierredepaz/alternate-realities/blob/master/assets/pdf/bauhaus.pdf), Samela Nikolic, UDK Brojevi, 2014.
+* [Theater Technology and The Aesthetic Shift](https://github.com/pierredepaz/alternate-realities/blob/master/assets/pdf/aaronson.pdf), Arnold Aronson, University of Michigan Press, 2008.
 * [The Significance of Plot Without Conflict](http://stilleatingoranges.tumblr.com/post/25153960313/the-significance-of-plot-without-conflict), Still Eating Oranges, 2012.
 
 ---

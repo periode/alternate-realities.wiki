@@ -120,7 +120,7 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 #### Staging/Light
 
 * [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
-* [The Bauhaus Theater: Oskar Schlemmer](https://github.com/pierredepaz/alternate-realities/pdf/tree/master/assets/bauhaus.pdf), Samela Nikolic, UDK Brojevi, 2014.
+* [The Bauhaus Theater: Oskar Schlemmer](https://github.com/pierredepaz/alternate-realities/blob/master/assets/pdf/bauhaus.pdf), Samela Nikolic, UDK Brojevi, 2014.
 
 ---
 

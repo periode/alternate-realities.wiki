@@ -64,7 +64,7 @@
 * [OpenVR Controller API](https://docs.unity3d.com/Manual/OpenVRControllers.html), Unity Docs.
 * [Imagining the Future of VR filmmaking at Google](https://www.technologyreview.com/s/603468/imagining-the-future-of-vr-at-google/), Jessica Brillhardt, MIT Technology Review, 2017.
 
-* [In Praise of Shadows](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/krueger.pdf), Junichiro Tanizaki, Leete's Islands Books, 1977.
+* [In Praise of Shadows](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/tanizaki.pdf), Junichiro Tanizaki, Leete's Islands Books, 1977.
 
 ---
 
@@ -137,7 +137,7 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 ### Week 15 - 05/02
 #### Media
 
-* Amusing Ourselves to Death, Neil Postman, Penguin Books , 1985, Introduction.
+* [Amusing Ourselves to Death](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/postman.pdf), Neil Postman, Penguin Books , 1985, Introduction.
 * [Can VR Bridge the Culture Gap & Counter Cultural Indoctrination?](http://voicesofvr.com/473-can-vr-bridge-the-culture-gap-counter-cultural-indoctrination/), Brian Sharp, voicesofvr.com, 2016.
 
 ---

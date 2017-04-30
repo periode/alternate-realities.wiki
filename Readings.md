@@ -137,7 +137,7 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 ### Week 15 - 05/02
 #### Media
 
-* [Amusing Ourselves to Death](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/postman.pdf), Neil Postman, Penguin Books , 1985, Introduction.
+* [Amusing Ourselves to Death](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/postman.pdf), Neil Postman, Penguin Books , 1985, Part I. The Medium is the Metaphor.
 * [Can VR Bridge the Culture Gap & Counter Cultural Indoctrination?](http://voicesofvr.com/473-can-vr-bridge-the-culture-gap-counter-cultural-indoctrination/), Brian Sharp, voicesofvr.com, 2016.
 
 ---

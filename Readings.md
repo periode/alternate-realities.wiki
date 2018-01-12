@@ -19,14 +19,14 @@
 
 ---
 
-### Week 1 - 01/24
+### Week 1 - 01/23
 #### Introduction
 
 * [David Byrne On Not Being Afraid To Fail](https://thecreativeindependent.com/people/david-byrne-on-not-being-afraid-to-fail/), Bradon Stosuy, thecreativeindependent.com, 2017.
 
 ---
 
-### Week 2 - 01/31
+### Week 2 - 01/30
 #### Environment
 
 * [Responsive Environments](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/krueger.pdf), Myron Krueger, University of Wisconsin, 1977.
@@ -34,7 +34,7 @@
 
 ---
 
-### Week 3 - 02/07
+### Week 3 - 02/06
 #### Interaction
 
 
@@ -43,14 +43,14 @@
 
 ---
 
-### Week 4 - 02/14
+### Week 4 - 02/13
 #### Project #1 - Vive
 
 * none
 
 ---
 
-### Week 5 - 02/21
+### Week 5 - 02/20
 #### Interface
 
 * [The Humane Representation of Thought](https://vimeo.com/115154289), Brett Victor, worrydream.com, 2014.
@@ -58,7 +58,7 @@
 
 ---
 
-### Week 6 - 02/28
+### Week 6 - 02/27
 #### External Assets
 
 * [OpenVR Controller API](https://docs.unity3d.com/Manual/OpenVRControllers.html), Unity Docs.
@@ -68,28 +68,28 @@
 
 ---
 
-### Week 7 - 03/07
+### Week 7 - 03/06
 #### Design Document
 
 * [The Anatomy of a Design Document](http://www.gamasutra.com/view/feature/131791/the_anatomy_of_a_design_document_.php?print=1), Tim Ryan, gamasutra.com, 1999.
 
 ---
 
-### Week 8 - 03/14
-#### Midterm
+### 03/13
+#### Spring Break
 
 * none
 
 ---
 
-### Week 9 - 03/21
+### Week 8 - 03/20
 #### Spring Break
 
 * Fictions, José-Luis Borges, Penguin, 2000.
 
 ---
 
-### Week 10 - 03/28
+### Week 9 - 03/27
 #### Social Reality
 
 * [Lessons from Building Social Experiences in VR](https://code.facebook.com/posts/1749617585290346/lessons-from-building-social-experiences-in-vr/), Michael Booth, 2016.
@@ -99,7 +99,7 @@
 
 ---
 
-### Week 11 - 04/04
+### Week 10 - 04/03
 #### Spatial Fiction
 
 * Invisible Cities, Italo Calvino, Harcourt, 1978.
@@ -107,7 +107,7 @@
 
 ---
 
-### Week 12 - 04/11
+### Week 11 - 04/10
 #### Sound Design / Alpha
 
 * [The Harmonics Of Interaction](http://www.davidrokeby.com/harm.html), David Rokeby, MUSICWORKS 46: Sound and Movement, 1990.
@@ -116,7 +116,7 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 ---
 
-### Week 13 - 04/18
+### Week 12 - 04/17
 #### Dramaturgy
 
 * [Theater & Technology](https://www.theguardian.com/stage/theatreblog/2008/apr/17/theatretechnology), Lyn Gardner, 2008.
@@ -127,14 +127,14 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 ---
 
-### Week 14 - 04/25
+### Week 13 - 04/24
 #### Milestones / Beta
 
 * none
 
 ---
 
-### Week 15 - 05/02
+### Week 14 - 05/01
 #### Media
 
 * [Amusing Ourselves to Death](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/postman.pdf), Neil Postman, Penguin Books , 1985, Part I. The Medium is the Metaphor.
@@ -142,7 +142,5 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 ---
 
-### Week 15 - 05/09
-#### Final / Gold
-
-* none
+### Week 15 - 05/08
+### Finals

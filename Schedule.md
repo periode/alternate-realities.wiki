@@ -1,42 +1,41 @@
 ### Table of Contents
 * [Week 1](#week-1---0123) - Intro
-* [Week 2](#week-2---0130) - Virtual vs. Real Environments
+* [Week 2](#week-2---0130) - Environments
 * [Week 3](#week-3---0206) - Interactions
-* [Week 4](#week-4---0213) - Vive
+* [Week 4](#week-4---0213) - HTC Vive - **Project Due**
 * [Week 5](#week-5---0220) - User Interface
-* [Week 6](#week-6---0227) - External Assets
-* [Week 7](#week-7---0306) - Design Document
+* [Week 6](#week-6---0227) - Networking I
+* [Week 7](#week-7---0306) - Guest Lectures - **Project Due** - Design Document
 * [Spring Break](#0313)
-* [Week 9](#week-9---0327) - Social Reality
-* [Week 10](#week-10---0403) - Spatial Fiction
+* [Week 9](#week-9---0327) - Networking II
+* [Week 10](#week-10---0403) - Dramaturgy / Spatial Fiction
 * [Week 11](#week-11---0410) - Sound Design
-* [Week 12](#week-12---0417) - Dramaturgy
-* [Week 13](#week-13---0424) - Milestones
-* [Week 14](#week-14---0501) - Virtual Media
-* [Finals](#week-15---0508) - Final Presentation
+* [Week 12](#week-12---0417) - Milestones
+* [Week 13](#week-13---0424) - Virtual Media
+* [Week 14](#week-14---0501) - Final Presentations **IM Show**
 
 
 ---
 
 ---
 
-### Week 1 - 01/23
-#### Introduction
+### Week 1 
+#### Lecture - 01/23 - Introduction
 
 * [David Byrne On Not Being Afraid To Fail](https://thecreativeindependent.com/people/david-byrne-on-not-being-afraid-to-fail/), Bradon Stosuy, thecreativeindependent.com, 2017.
 
 ---
 
-### Week 2 - 01/30
-#### Environment
+### Week 2
+#### Lecture  - 01/30 - Environment
 
 * [Responsive Environments](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/krueger.pdf), Myron Krueger, University of Wisconsin, 1977.
 * Hamlet On The Holodeck, Janet Murray, MIT Press, 1998, Chap. 3 & 4 (up to, but not including *Structuring Collective Participation with Roles*).
 
 ---
 
-### Week 3 - 02/06
-#### Interaction
+### Week 3
+#### Lecture - 02/06 - Interactions
 
 
 * [The Poetics of Interactivity](http://www.immersence.com/publications/2003/2003-Mmorse-full.html), Margaret Morse, in Women,  Art and Technology, MIT Press, 2003.
@@ -44,23 +43,23 @@
 
 ---
 
-### Week 4 - 02/13
-#### Project #1 - Vive
+### Week 4
+#### Lecture - 02/13 - Project #1 - Vive
 
 * none
 
 ---
 
-### Week 5 - 02/20
-#### Interface
+### Week 5
+#### Lecture  - 02/20 - Interface
 
 * [The Humane Representation of Thought](https://vimeo.com/115154289), Brett Victor, worrydream.com, 2014.
 * [What would a 3D operating System look like?](http://blog.leapmotion.com/truly-3d-operating-system-look-like/), Jody Medich, leapmotion.com, 2015.
 
 ---
 
-### Week 6 - 02/27
-#### Networking I
+### Week 6
+#### Lecture  - 02/27 - Networking I
 
 * [OpenVR Controller API](https://docs.unity3d.com/Manual/OpenVRControllers.html), Unity Docs.
 * [Imagining the Future of VR filmmaking at Google](https://www.technologyreview.com/s/603468/imagining-the-future-of-vr-at-google/), Jessica Brillhardt, MIT Technology Review, 2017.
@@ -69,8 +68,8 @@
 
 ---
 
-### Week 7 - 03/06
-#### Design Document
+### Week 7
+#### Lecture - 03/06 - Design Document
 
 * [The Anatomy of a Design Document](http://www.gamasutra.com/view/feature/131791/the_anatomy_of_a_design_document_.php?print=1), Tim Ryan, gamasutra.com, 1999.
 
@@ -90,8 +89,8 @@
 
 ---
 
-### Week 9 - 03/27
-#### Social Reality
+### Week 9
+#### Lecture  - 03/27 - Networking II
 
 * [Lessons from Building Social Experiences in VR](https://code.facebook.com/posts/1749617585290346/lessons-from-building-social-experiences-in-vr/), Michael Booth, 2016.
 * [Validating Test Chambers to Study Communication Mechanics](https://dl.acm.org/citation.cfm?id=2810302), Deepika Vaddi, CHI Play 2015.
@@ -100,16 +99,16 @@
 
 ---
 
-### Week 10 - 04/03
-#### Spatial Fiction
+### Week 10
+#### Lecture  - 04/03 - Spatial Fiction
 
 * Invisible Cities, Italo Calvino, Harcourt, 1978.
 * [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
 
 ---
 
-### Week 11 - 04/10
-#### Sound Design / Alpha
+### Week 11
+#### Lecture  - 04/10 - Sound Design / Alpha
 
 * [The Harmonics Of Interaction](http://www.davidrokeby.com/harm.html), David Rokeby, MUSICWORKS 46: Sound and Movement, 1990.
 * [Implications of Interactivity: What Does it Mean for
@@ -117,8 +116,8 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 ---
 
-### Week 12 - 04/17
-#### Dramaturgy
+### Week 12
+#### Lecture - 04/17 - Dramaturgy
 
 * [Theater & Technology](https://www.theguardian.com/stage/theatreblog/2008/apr/17/theatretechnology), Lyn Gardner, 2008.
 * [Why Theater Should Embrace New Technology](https://www.theguardian.com/stage/theatreblog/2010/mar/23/stage-theatre-digital-technology-ished), Lyn Gardner, 2010.
@@ -128,20 +127,20 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 ---
 
-### Week 13 - 04/24
-#### Milestones / Beta
+### Week 13
+#### Lecture  - 04/24 - Milestones / Beta
 
 * none
 
 ---
 
-### Week 14 - 05/01
-#### Media
+### Week 14
+#### Lecture  - 05/01 - Media
 
 * [Amusing Ourselves to Death](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/postman.pdf), Neil Postman, Penguin Books , 1985, Part I. The Medium is the Metaphor.
 * [Can VR Bridge the Culture Gap & Counter Cultural Indoctrination?](http://voicesofvr.com/473-can-vr-bridge-the-culture-gap-counter-cultural-indoctrination/), Brian Sharp, voicesofvr.com, 2016.
 
 ---
 
-### Week 15 - 05/08
-### Finals
+### Week 15
+### Lecture - 05/08 - Finals

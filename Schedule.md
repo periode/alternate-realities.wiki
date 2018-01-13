@@ -26,6 +26,11 @@
 
 #### Lab - 01/25
 
+#### Homework (due 01/30)
+
+* Set-up your development blog and update your URL on the [wiki](https://github.com/periode/alternate-realities/wiki/Blogs.html)
+* Blog about a particular environment that you like and why you like it, what emotions it makes you feel (it can be from real life, from a movie, a theater set, a book, a game, etc.)
+
 ---
 
 ### Week 2
@@ -35,6 +40,12 @@
 * Hamlet On The Holodeck, Janet Murray, MIT Press, 1998, Chap. 3 & 4 (up to, but not including *Structuring Collective Participation with Roles*).
 
 #### Lab - 02/01
+
+
+#### Homework (due 02/06)
+
+* Using Unity's prefabs and scripts only, generate an environment that reflects the emotion you mentioned in your previous blog post. Post screenshots of the result.
+* Blog about a particular interaction that you like (between two human beings, a human and a non human, etc.). Think about the practical step for that interaction to take place, and the feeling that this interaction creates both during and after it has taken place.
 
 ---
 
@@ -47,14 +58,25 @@
 
 #### Lab - 02/08
 
+#### Homework (due 02/13)
+
+* Prepare for project presentations //CF THE GUIDELINES FOR PRES.
+
 ---
 
 ### Week 4
-#### Lecture - 02/13 - Project #1 - Vive
+#### Lecture - 02/13 - Project #1 - Unity
 
 * none
 
+#### Homework (due 02/15)
+
+* Post on your blog a proposal for your first Vive project. Be prepared to discuss it briefly in class.
+
 #### Lab - 02/15
+
+* Project proposal presentations
+* Introduction to workflow development with the HTC Vive
 
 ---
 
@@ -63,30 +85,42 @@
 
 * [The Humane Representation of Thought](https://vimeo.com/115154289), Brett Victor, worrydream.com, 2014.
 * [What would a 3D operating System look like?](http://blog.leapmotion.com/truly-3d-operating-system-look-like/), Jody Medich, leapmotion.com, 2015.
+* [OpenVR Controller API](https://docs.unity3d.com/Manual/OpenVRControllers.html), Unity Docs.
+* [Imagining the Future of VR filmmaking at Google](https://www.technologyreview.com/s/603468/imagining-the-future-of-vr-at-google/), Jessica Brillhardt, MIT Technology Review, 2017.
 
 #### Lab - 02/22
+
+* Unity UI
+
+#### Homework (due 02/27)
+
+* Implement a simple UI system using the touchpad of the Vive Controller to navigate a dataset. Think about the following elements: how do you represent the value you control? how do you allow your user to navigate an information space? where does the user live in relation to the interface?
 
 ---
 
 ### Week 6
 #### Lecture  - 02/27 - Networking I
 
-* [OpenVR Controller API](https://docs.unity3d.com/Manual/OpenVRControllers.html), Unity Docs.
-* [Imagining the Future of VR filmmaking at Google](https://www.technologyreview.com/s/603468/imagining-the-future-of-vr-at-google/), Jessica Brillhardt, MIT Technology Review, 2017.
-
-* [In Praise of Shadows](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/tanizaki.pdf), Junichiro Tanizaki, Leete's Islands Books, 1977.
+* Some reading about Photon and Unity
 
 #### Lab - 03/01
+
+* Work on projects
+
+#### Homework (due 03/06)
+
+* Prepare for project presentations
 
 ---
 
 ### Week 7
-#### Lecture - 03/06 - Design Document
+#### Lecture - 03/06 - Guest Lectures from Imagine Science
 
-* [The Anatomy of a Design Document](http://www.gamasutra.com/view/feature/131791/the_anatomy_of_a_design_document_.php?print=1), Tim Ryan, gamasutra.com, 1999.
 
 #### Lab - 03/08
 
+* Project presentations
+* [The Anatomy of a Design Document](http://www.gamasutra.com/view/feature/131791/the_anatomy_of_a_design_document_.php?print=1), Tim Ryan, gamasutra.com, 1999.
 ---
 
 ### Spring Break - 03/13
@@ -104,6 +138,8 @@
 * [Why VR Isn’t Going to Further Isolate Us Like Your Parents Think It Will](https://virtualrealitypop.com/why-vr-isnt-going-to-further-isolate-us-like-your-parents-think-it-will-4a0fae73f707#.m0ieytwex), Shawn Kilmer, 2016.
 
 #### Lab - 03/29
+
+#### Homework (due 04/01)
 
 ---
 

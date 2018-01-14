@@ -101,7 +101,7 @@ Here is how to get input from each Vive controller independently.
 
 The best way to go about working with Vive Controllers with controllers is to have a 'InteractionManager' object. That object should have all of the code that you want to execute whenever any interaction happens. Attach a script to that manager (in the [Week 06 project]() I called it `Interactions.cs`).
 
-Inside `Interactions.cs`, you should declare **public** functions that will do whatever you want to happen when there is a specific interaction (e.g. a Trigger is pressed).
+Inside `Interactions.cs`, you should declare **public** functions that will do whatever you want to happen when there is a specific interaction (e.g. a Trigger is pressed). Say we call it `MyFunction()`.
 
 Back in the `InputManager.cs` script, you can directly call whatever function you want by writing something along the lines of:
 `GameObject.Find("InteractionManager").GetComponent<Interactions>().HandleLeftTriggerPressed();`

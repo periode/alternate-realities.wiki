@@ -1,44 +1,20 @@
 # Welcome to the Alternate Realities wiki!
 
 
-**[SYLLABUS](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/syllabus.pdf)**
+**[Syllabus](https://github.com/periode/alternate-realities/tree/master/assets/pdf/syllabus.pdf)** | The full syllabus.
 
-**[READINGS](https://github.com/pierredepaz/alternate-realities/wiki/Readings)**
+**[Schedule](https://github.com/periode/alternate-realities/wiki/Schedule)** | The full schedule for lectures, labs, homework and due dates.
 
-**[HOMEWORK](https://github.com/pierredepaz/alternate-realities/wiki/Homework)**
+**[Projects](https://github.com/periode/alternate-realities/wiki/Projects)** | Guidelines for project submissions, presentations and prompts for each project.
 
-**[LECTURES](https://github.com/pierredepaz/alternate-realities/wiki/Lectures)**
+**[Slides](https://github.com/periode/alternate-realities/wiki/Slides)** | Slides used during lectures.
 
-**[WORKSHOPS](https://github.com/pierredepaz/alternate-realities/wiki/Workshops)**
+**[Blogs](https://github.com/periode/alternate-realities/wiki/Blogs)**
 
-**[CLASS BLOGS](https://github.com/pierredepaz/alternate-realities/wiki/Blogs)**
+**[Resources](https://github.com/periode/alternate-realities/wiki/Resources)** | Articles, tutorials and videos on technical/unity topics.
 
-**[TECHNICAL RESOURCES](https://github.com/pierredepaz/alternate-realities/wiki/Technical)**
+**[Inspiration](https://github.com/periode/alternate-realities/wiki/Inspiration)** | Inspiration for VR and non-VR projects.
 
-**[INSPIRATION](https://github.com/pierredepaz/alternate-realities/wiki/Inspiration)**
-
-**[NOTES](https://github.com/pierredepaz/alternate-realities/wiki/Notes)**
+**[Notes](https://github.com/periode/alternate-realities/wiki/Notes)** | Class-specific tutorials.
 
 ***
-
-### Guidelines for project submissions:
-
-Project Submissions (per group):
-
-* Send me (pierre.depaz@nyu.edu) a .zip file of your Unity project folder.
-
-
-***
-
-
-### Project Presentations:
-
-1. What is the idea behind the project?
-
-2. What were the interactions you focused on?
-
-3. Demo of project
-
-4. Show parts of the code which deal with the interaction.
-
-5. Mention user-testing.

@@ -19,7 +19,7 @@
 
 ---
 
-### Week 1 
+### Week 1
 #### Lecture - 01/23 - Introduction
 
 * [David Byrne On Not Being Afraid To Fail](https://thecreativeindependent.com/people/david-byrne-on-not-being-afraid-to-fail/), Bradon Stosuy, thecreativeindependent.com, 2017.
@@ -34,25 +34,30 @@
 
 * Set-up your development blog and update your URL on the [wiki](https://github.com/periode/alternate-realities/wiki/Blogs.html)
 * Blog about a particular environment that you like and why you like it, what emotions it makes you feel (it can be from real life, from a movie, a theater set, a book, a game, etc.)
-* Write a simple Unity scene that only holds one GameObject with a main Script and creates an environment at run time.
+* Write a simple Unity scene that only holds one GameObject with a main Script and spawns Game Objects at run time.
 
 ---
 
 ### Week 2
 #### Lecture  - 01/30 - Environment
 
-* [Responsive Environments](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/krueger.pdf), Myron Krueger, University of Wisconsin, 1977.
+* [Responsive Environments](https://github.com/periode/alternate-realities/tree/master/assets/pdf/krueger.pdf), Myron Krueger, University of Wisconsin, 1977.
 * Hamlet On The Holodeck, Janet Murray, MIT Press, 1998, Chap. 3 & 4 (up to, but not including *Structuring Collective Participation with Roles*).
 
 #### Homework (due 02/01)
 
-* Blog about an idea that you have for your first project.
+* Blog about a concept you want to explore for your first project.
+* Read something about Unity Physics.
 
 #### Lab - 02/01
 
 * Interaction
+* * Mouse and Keyboard Events
+* * Raycasting
 * Physics
-* Raycasting
+* * Colliders
+* * Triggers
+* * Rigidbodies
 
 #### Homework (due 02/06)
 
@@ -72,30 +77,34 @@
 #### Lab - 02/08
 
 * Introduction to Assets
-* Materials
-* Audio
-* 3D models (Dustin)
-* Work on projects.
+* * Materials
+* * Audio
+* * 3D models (Dustin)
 
 #### Homework (due 02/13)
 
-* Prepare for project presentations //CF THE GUIDELINES FOR PRES.
+* Prepare to present [Project #1 - Brave New World](https://github.com/periode/alternate-realities/wiki/Projects.html).
 
 ---
 
 ### Week 4
-#### Lecture - 02/13 - Project #1 - Unity
+#### Lecture - 02/13 - Project #1
 
-* none
+* Project presentations
 
 #### Homework (due 02/15)
 
-* Post on your blog a proposal for your first Vive project. Be prepared to discuss it briefly in class.
+* Post on your blog a proposal for your first group project with the HTC Vive. Be prepared to discuss it briefly in class.
+* Read your classmates' proposals before coming to class.
 
 #### Lab - 02/15
 
-* Project proposal presentations
-* Introduction to workflow development with the HTC Vive
+* Discussing project proposals.
+* Introduction to workflow development with the HTC Vive.
+
+#### Homework (due 02/16)
+
+* Form groups for Project #2
 
 ---
 
@@ -109,11 +118,12 @@
 
 #### Lab - 02/22
 
-* Unity UI
+* Unity UI system.
 
 #### Homework (due 02/27)
 
-* Implement a simple UI system using the touchpad of the Vive Controller to navigate a dataset. Think about the following elements: how do you represent the value you control? how do you allow your user to navigate an information space? where does the user live in relation to the interface?
+* Read The Library of Babel, Jose-Luis Borges.
+* Implement a simple UI system using the touchpad of the Vive Controller to navigate the Babel dataset. Think about the following elements: how do you represent the value you control? how do you allow your user to navigate an information space? where does the user exist in relation to the interface?
 
 ---
 
@@ -129,30 +139,34 @@
 
 #### Homework (due 03/06)
 
-* Prepare for project presentations.
+* Prepare your [Project #2 - Motion Design](https://github.com/periode/alternate-realities/wiki/Projects.html) presentations.
 
 ---
 
 ### Week 7
-#### Lecture - 03/06 - Guest Lectures 
+#### Lecture - 03/06 - Guest Lectures
 
 * Pascuale
 * Milla
 
 #### Lab - 03/08
 
-* Project presentations
+* Project presentations and guest critique.
 * [The Anatomy of a Design Document](http://www.gamasutra.com/view/feature/131791/the_anatomy_of_a_design_document_.php?print=1), Tim Ryan, gamasutra.com, 1999.
 
 ---
 
-### Spring Break - 03/13
+#### Homework (due 03/13)
+* Write-up individual design documents for your next project and upload them to your github folder.
+
+### Spring Break - 03/20
 
 #### Reading
-* Invisible Cities
+* Invisible Cities, Italo Calvino.
 
-#### Homework (due 03/26)
-* Write-up your Design Document and you Technical Document
+#### Homework (due 03/27)
+* Read your classmates design documents.
+* Send me a list of two projects you would like to work on and two people you would like to work with.
 
 ---
 
@@ -172,7 +186,7 @@
 #### Homework (due 04/03)
 
 * Blog about a particular city that you liked and why. Focus on the spatial layout and how inhabitants evolve geographically.
-* Implement a simple networked environment using Photon, allowing for a Spectator Mode if using a non-VR device. Some things to think about: what do you reveal about each players? what range of interaction do you allow?
+* Implement a simple networked environment using Photon, allowing for a Spectator Mode if using a non-VR device.
 
 ---
 
@@ -180,10 +194,11 @@
 #### Lecture  - 04/03 - Spatial Fiction
 
 * [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
+* Have sth else
 
 #### Lab - 04/05
 
-* Work on projects
+* Work on projects.
 
 #### Homework (due 04/10)
 
@@ -221,22 +236,22 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 #### Lab - 04/19
 
 * Work on projects.
-* Intro to Shaders.
+* Intro to Unity shaders.
 
 #### Homework (due 04/25)
 
-* User-test your project and write up the results.
+* User-test your project with at least three different people and write up the results.
 
 ---
 
 ### Week 13
 #### Lecture  - 04/24 - Milestones / Beta
 
-* none
+* User-testing presentations.
 
 #### Lab - 04/26
 
-* Playtesting
+* Additional user-testing session.
 
 #### Homework (due 05/01)
 
@@ -255,7 +270,7 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 #### Lab - 05/03
 
-* Work on project, starting with the feedback from playtesting.
+* Work on your project, starting with the feedback from playtesting.
 
 ---
 

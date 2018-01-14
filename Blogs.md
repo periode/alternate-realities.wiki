@@ -2,6 +2,13 @@
 
 Please edit this document, by clicking the edit button at the top right corner, and add your blog URL.
 
+#### Spring 2018
+
+* [Pierre](your-url-here)
+
+
+#### Spring 2017
+
 * [Alexandru Grigoras](https://grigoras-alexandru.ga/blog)
 * [Lateefa Almazrooei](https://lateefavr.tumblr.com/)
 * [Batu Aytemiz](https://batuthinks.wordpress.com/)

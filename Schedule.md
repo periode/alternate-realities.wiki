@@ -26,10 +26,15 @@
 
 #### Lab - 01/25
 
+* Introduction to Unity
+* Game Objects / Prefabs
+* Scripts
+
 #### Homework (due 01/30)
 
 * Set-up your development blog and update your URL on the [wiki](https://github.com/periode/alternate-realities/wiki/Blogs.html)
 * Blog about a particular environment that you like and why you like it, what emotions it makes you feel (it can be from real life, from a movie, a theater set, a book, a game, etc.)
+* Write a simple Unity scene that only holds one GameObject with a main Script and creates an environment at run time.
 
 ---
 
@@ -39,13 +44,21 @@
 * [Responsive Environments](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/krueger.pdf), Myron Krueger, University of Wisconsin, 1977.
 * Hamlet On The Holodeck, Janet Murray, MIT Press, 1998, Chap. 3 & 4 (up to, but not including *Structuring Collective Participation with Roles*).
 
+#### Homework (due 02/01)
+
+* Blog about an idea that you have for your first project.
+
 #### Lab - 02/01
 
+* Interaction
+* Physics
+* Raycasting
 
 #### Homework (due 02/06)
 
 * Using Unity's prefabs and scripts only, generate an environment that reflects the emotion you mentioned in your previous blog post. Post screenshots of the result.
 * Blog about a particular interaction that you like (between two human beings, a human and a non human, etc.). Think about the practical step for that interaction to take place, and the feeling that this interaction creates both during and after it has taken place.
+* Update your previous homework to include at least one interaction.
 
 ---
 
@@ -57,6 +70,12 @@
 * [Aesthetics of Interaction in Digital Art](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/kwasteck.pdf), Katja Kwastek, MIT Press, 2013, Chap. 4, sections *Actors*, *Space* and *Time*.
 
 #### Lab - 02/08
+
+* Introduction to Assets
+* Materials
+* Audio
+* 3D models (Dustin)
+* Work on projects.
 
 #### Homework (due 02/13)
 
@@ -101,26 +120,30 @@
 ### Week 6
 #### Lecture  - 02/27 - Networking I
 
-* Some reading about Photon and Unity
+* Some reading about Photon and Unity.
+* Simple exercise to get everyone going on networking.
 
 #### Lab - 03/01
 
-* Work on projects
+* Work on projects.
 
 #### Homework (due 03/06)
 
-* Prepare for project presentations
+* Prepare for project presentations.
 
 ---
 
 ### Week 7
-#### Lecture - 03/06 - Guest Lectures from Imagine Science
+#### Lecture - 03/06 - Guest Lectures 
 
+* Pascuale
+* Milla
 
 #### Lab - 03/08
 
 * Project presentations
 * [The Anatomy of a Design Document](http://www.gamasutra.com/view/feature/131791/the_anatomy_of_a_design_document_.php?print=1), Tim Ryan, gamasutra.com, 1999.
+
 ---
 
 ### Spring Break - 03/13
@@ -128,10 +151,15 @@
 #### Reading
 * Invisible Cities
 
+#### Homework (due 03/26)
+* Write-up your Design Document and you Technical Document
+
 ---
 
 ### Week 9
 #### Lecture  - 03/27 - Networking II
+
+##### Readings
 
 * [Lessons from Building Social Experiences in VR](https://code.facebook.com/posts/1749617585290346/lessons-from-building-social-experiences-in-vr/), Michael Booth, 2016.
 * [On Face-Work: An Analysis of Ritual Elements in Social Interactions](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/goffman.pdf) in Interaction Ritual, Erving Goffman, Pantheon Books, 2003.
@@ -139,7 +167,12 @@
 
 #### Lab - 03/29
 
-#### Homework (due 04/01)
+* Photon pt. 2
+
+#### Homework (due 04/03)
+
+* Blog about a particular city that you liked and why. Focus on the spatial layout and how inhabitants evolve geographically.
+* Implement a simple networked environment using Photon, allowing for a Spectator Mode if using a non-VR device. Some things to think about: what do you reveal about each players? what range of interaction do you allow?
 
 ---
 
@@ -150,20 +183,34 @@
 
 #### Lab - 04/05
 
+* Work on projects
+
+#### Homework (due 04/10)
+
+* Pick a sound effect that you really like, from a movie, from real life, from a radio show, from a game. Upload it to [vocaroo](http://vocaroo.com/?upload) and blog about it.
+* Blog about your progress on your project.
+
 ---
 
 ### Week 11
 #### Lecture  - 04/10 - Sound Design / Alpha
 
-* [The Harmonics Of Interaction](http://www.davidrokeby.com/harm.html), David Rokeby, MUSICWORKS 46: Sound and Movement, 1990.
 * [Implications of Interactivity: What Does it Mean for
 Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/collins.pdf), Karen Collins, The Oxford Handbook of New Audiovisual Aesthetics, 2013.
 
 #### Lab - 04/12
+
+* Intro to advanced sound in Unity.
+* Intro to sound editing.
+
+#### Homework (due 04/17)
+
+* Blog about your project updates.
+
 ---
 
 ### Week 12
-#### Lecture - 04/17 - Dramaturgy
+#### Lecture - 04/17 - Dramaturgy / Lighting
 
 * [Theater & Technology](https://www.theguardian.com/stage/theatreblog/2008/apr/17/theatretechnology), Lyn Gardner, 2008.
 * [Why Theater Should Embrace New Technology](https://www.theguardian.com/stage/theatreblog/2010/mar/23/stage-theatre-digital-technology-ished), Lyn Gardner, 2010.
@@ -173,6 +220,13 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 #### Lab - 04/19
 
+* Work on projects.
+* Intro to Shaders.
+
+#### Homework (due 04/25)
+
+* User-test your project and write up the results.
+
 ---
 
 ### Week 13
@@ -181,6 +235,15 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 * none
 
 #### Lab - 04/26
+
+* Playtesting
+
+#### Homework (due 05/01)
+
+* Answer the following questions on your blog:
+* * What makes **VR** different from the other mediums you've worked with?
+* * Give an example where, in your opinion, VR is *less* interesting than an older medium (digital screen, print, recorded music, etc.)
+* * Give an example where, in your opinion, VR is *more* interesting than an older medium (digital screen, print, recorded music, etc.)
 
 ---
 
@@ -192,9 +255,16 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 #### Lab - 05/03
 
+* Work on project, starting with the feedback from playtesting.
+
 ---
 
 ### Week 15
 ### Lecture - 05/08 - Finals
 
+* Final project presentations.
+
 #### Lab - 05/10
+
+* Documentation session.
+* Class wrap-up.

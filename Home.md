@@ -15,6 +15,8 @@
 
 **[Inspiration](https://github.com/periode/alternate-realities/wiki/Inspiration)** | Inspiration for VR and non-VR projects.
 
-**[Notes](https://github.com/periode/alternate-realities/wiki/Notes)** | Class-specific tutorials.
+**[Installation Notes](https://github.com/periode/alternate-realities/wiki/Installation)** | Notes on getting started with GoogleVR.
+
+**[Vive Notes](https://github.com/periode/alternate-realities/wiki/Vive)** | Notes on how to work with the Vive.
 
 ***

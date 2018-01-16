@@ -7,9 +7,10 @@
 * [Week 6](#week-6) - Networking I
 * [Week 7](#week-7) - Guest Lectures - **Project Due** - Design Document
 * [Spring Break](#spring-break---0313)
-* [Week 9](#week-9) - Networking II
-* [Week 10](#week-10) - Dramaturgy / Spatial Fiction
-* [Week 11](#week-11) - Sound Design
+* [Week 8](#week-8) - Networking II
+* [Week 9](#week-9) - Spatial Fiction
+* [Week 10](#week-10) - Sound Design
+* [Week 11](#week-11) - Lighting
 * [Week 12](#week-12) - Milestones
 * [Week 13](#week-13) - Virtual Media
 * [Week 14](#week-14) - Final Presentations **IM Show**
@@ -170,10 +171,8 @@
 
 ---
 
-### Week 9
+### Week 8
 #### Lecture  - 03/27 - Networking II
-
-##### Readings
 
 * [Lessons from Building Social Experiences in VR](https://code.facebook.com/posts/1749617585290346/lessons-from-building-social-experiences-in-vr/), Michael Booth, 2016.
 * [On Face-Work: An Analysis of Ritual Elements in Social Interactions](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/goffman.pdf) in Interaction Ritual, Erving Goffman, Pantheon Books, 2003.
@@ -190,7 +189,7 @@
 
 ---
 
-### Week 10
+### Week 9
 #### Lecture  - 04/03 - Spatial Fiction
 
 * [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
@@ -207,7 +206,7 @@
 
 ---
 
-### Week 11
+### Week 10
 #### Lecture  - 04/10 - Sound Design / Alpha
 
 * [Implications of Interactivity: What Does it Mean for
@@ -224,7 +223,7 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 ---
 
-### Week 12
+### Week 11
 #### Lecture - 04/17 - Dramaturgy / Lighting
 
 * [Theater & Technology](https://www.theguardian.com/stage/theatreblog/2008/apr/17/theatretechnology), Lyn Gardner, 2008.
@@ -244,7 +243,7 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 ---
 
-### Week 13
+### Week 12
 #### Lecture  - 04/24 - Milestones / Beta
 
 * User-testing presentations.
@@ -262,7 +261,7 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 ---
 
-### Week 14
+### Week 13
 #### Lecture  - 05/01 - Media
 
 * [Amusing Ourselves to Death](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/postman.pdf), Neil Postman, Penguin Books , 1985, Part I. The Medium is the Metaphor.
@@ -274,7 +273,7 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 ---
 
-### Week 15
+### Week 14
 ### Lecture - 05/08 - Finals
 
 * Final project presentations.

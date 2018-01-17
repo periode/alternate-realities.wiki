@@ -52,9 +52,10 @@
 
 #### Lab - 02/01
 
-* Interaction
-* * Mouse and Keyboard Events
-* * Raycasting
+* Introduction to Assets
+* * 3D models (Dustin)
+* * Materials
+* * Audio
 * Physics
 * * Colliders
 * * Triggers
@@ -77,10 +78,9 @@
 
 #### Lab - 02/08
 
-* Introduction to Assets
-* * Materials
-* * Audio
-* * 3D models (Dustin)
+* Interaction
+* * Mouse and Keyboard Events
+* * Raycasting
 
 #### Homework (due 02/13)
 

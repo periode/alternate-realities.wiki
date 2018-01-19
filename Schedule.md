@@ -23,6 +23,7 @@
 ### Week 1
 #### Lecture - 01/23 - Introduction
 
+*optional reading*
 * [David Byrne On Not Being Afraid To Fail](https://thecreativeindependent.com/people/david-byrne-on-not-being-afraid-to-fail/), Bradon Stosuy, thecreativeindependent.com, 2017.
 
 #### Lab - 01/25

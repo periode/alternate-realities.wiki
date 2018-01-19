@@ -36,7 +36,7 @@
 
 * Set-up your development blog and update your URL on the [wiki](https://github.com/periode/alternate-realities/wiki/Blogs.html)
 * Blog about a particular environment that you like and why you like it, what emotions it makes you feel (it can be from real life, from a movie, a theater set, a book, a game, etc.)
-* Write a simple Unity scene that only holds one GameObject with a main Script and spawns Game Objects at run time.
+* Write a simple Unity scene that only holds one GameObject with a main Script and spawns Game Objects at run time. Try spawning them in particular shapes (tiles, columns, circles, etc.).
 
 ---
 
@@ -65,8 +65,8 @@
 #### Homework (due 02/06)
 
 * Using Unity's prefabs and scripts only, generate an environment that reflects the emotion you mentioned in your previous blog post. Post screenshots of the result.
+* Include at least one interaction.
 * Blog about a particular interaction that you like (between two human beings, a human and a non human, etc.). Think about the practical step for that interaction to take place, and the feeling that this interaction creates both during and after it has taken place.
-* Update your previous homework to include at least one interaction.
 
 ---
 
@@ -106,7 +106,7 @@
 
 #### Homework (due 02/16)
 
-* Form groups for Project #2
+* Form groups for [Project #2](https://github.com/periode/alternate-realities/wiki/Projects.html).
 
 ---
 
@@ -115,7 +115,6 @@
 
 * [The Humane Representation of Thought](https://vimeo.com/115154289), Brett Victor, worrydream.com, 2014.
 * [What would a 3D operating System look like?](http://blog.leapmotion.com/truly-3d-operating-system-look-like/), Jody Medich, leapmotion.com, 2015.
-* [OpenVR Controller API](https://docs.unity3d.com/Manual/OpenVRControllers.html), Unity Docs.
 * [Imagining the Future of VR filmmaking at Google](https://www.technologyreview.com/s/603468/imagining-the-future-of-vr-at-google/), Jessica Brillhardt, MIT Technology Review, 2017.
 
 #### Lab - 02/22
@@ -124,16 +123,22 @@
 
 #### Homework (due 02/27)
 
-* Read The Library of Babel, Jose-Luis Borges.
-* Implement a simple UI system using the touchpad of the Vive Controller to navigate the Babel dataset. Think about the following elements: how do you represent the value you control? how do you allow your user to navigate an information space? where does the user exist in relation to the interface?
+* Read [The Library of Babel](https://libraryofbabel.info/borges/borgeslibraryofbabelirby.pdf), Jose-Luis Borges.
+* Implement a simple UI system using the touchpad of the Vive Controller to navigate the Babel dataset. Think about the following elements:
+* * how do you represent the value you control?
+* * how do you allow your user to navigate an information space?
+* * where does the user exist in relation to the interface?
+* Install the Photon Unity Networking Package from the Asset Store.
 
 ---
 
 ### Week 6
 #### Lecture  - 02/27 - Networking I
 
-* Some reading about Photon and Unity.
-* Simple exercise to get everyone going on networking.
+* [Introduction](https://doc.photonengine.com/en-us/pun/current/getting-started/pun-intro), Photon Unity Networking.
+* [Initial Setup](https://doc.photonengine.com/en-us/pun/current/getting-started/initial-setup), Photon Unity Networking.
+* [Feature Overview](https://doc.photonengine.com/en-us/pun/current/getting-started/feature-overview), Photon Unity Networking.
+* Hands-on introduction to PUN.
 
 #### Lab - 03/01
 
@@ -167,8 +172,8 @@
 * Invisible Cities, Italo Calvino.
 
 #### Homework (due 03/27)
-* Read your classmates design documents.
-* Send me a list of two projects you would like to work on and two people you would like to work with.
+* Read your classmates' design documents.
+* Send me a list of two projects you would like to work on (including your own!) and two people you would like to work with.
 
 ---
 
@@ -181,11 +186,11 @@
 
 #### Lab - 03/29
 
-* Photon pt. 2
+* Photon Unity Networking pt. 2
 
 #### Homework (due 04/03)
 
-* Blog about a particular city that you liked and why. Focus on the spatial layout and how inhabitants evolve geographically.
+* Blog about a particular city that you liked in *Invisible Cities* and why. Focus on the spatial layout and how inhabitants are influenced/represented by its geography.
 * Implement a simple networked environment using Photon, allowing for a Spectator Mode if using a non-VR device.
 
 ---
@@ -194,7 +199,7 @@
 #### Lecture  - 04/03 - Spatial Fiction
 
 * [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
-* Have sth else
+* [Architectural Approaches](https://github.com/periode/alternate-realities/tree/master/assets/pdf/nitsche.pdf), Michael Nitsche, MIT Press, 2013.
 
 #### Lab - 04/05
 
@@ -215,8 +220,8 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 #### Lab - 04/12
 
-* Intro to advanced sound in Unity.
-* Intro to sound editing.
+* Sound editing in Audacity.
+* Advanced sound design in Unity.
 
 #### Homework (due 04/17)
 
@@ -236,22 +241,25 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 #### Lab - 04/19
 
 * Work on projects.
-* Intro to Unity shaders.
+* Shaders in Unity.
 
 #### Homework (due 04/25)
 
 * User-test your project with at least three different people and write up the results.
+* Include a least of all the bugs/features you will work on in order of priority.
 
 ---
 
 ### Week 12
 #### Lecture  - 04/24 - Milestones / Beta
 
-* User-testing presentations.
+* Discuss the results of your user-testing.
+* Work session.
 
 #### Lab - 04/26
 
 * Additional user-testing session.
+* Work session.
 
 #### Homework (due 05/01)
 

@@ -166,29 +166,29 @@
 #### Homework (due 03/13)
 * Write-up individual design documents for your next project and upload them to your github folder.
 
-### Spring Break - 03/20
+### Spring Break - 03/15
 
 #### Reading
 * Invisible Cities, Italo Calvino.
 
-#### Homework (due 03/27)
+#### Homework (due 03/20)
 * Read your classmates' design documents.
 * Send me a list of two projects you would like to work on (including your own!) and two people you would like to work with.
 
 ---
 
 ### Week 8
-#### Lecture  - 03/27 - Networking II
+#### Lecture  - 03/20 - Networking II
 
 * [Lessons from Building Social Experiences in VR](https://code.facebook.com/posts/1749617585290346/lessons-from-building-social-experiences-in-vr/), Michael Booth, 2016.
 * [On Face-Work: An Analysis of Ritual Elements in Social Interactions](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/goffman.pdf) in Interaction Ritual, Erving Goffman, Pantheon Books, 2003.
 * [Why VR Isn’t Going to Further Isolate Us Like Your Parents Think It Will](https://virtualrealitypop.com/why-vr-isnt-going-to-further-isolate-us-like-your-parents-think-it-will-4a0fae73f707#.m0ieytwex), Shawn Kilmer, 2016.
 
-#### Lab - 03/29
+#### Lab - 03/22
 
 * Photon Unity Networking pt. 2
 
-#### Homework (due 04/03)
+#### Homework (due 03/27)
 
 * Blog about a particular city that you liked in *Invisible Cities* and why. Focus on the spatial layout and how inhabitants are influenced/represented by its geography.
 * Implement a simple networked environment using Photon, allowing for a Spectator Mode if using a non-VR device.
@@ -196,16 +196,16 @@
 ---
 
 ### Week 9
-#### Lecture  - 04/03 - Spatial Fiction
+#### Lecture  - 03/27 - Spatial Fiction
 
 * [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
 * [Architectural Approaches](https://github.com/periode/alternate-realities/tree/master/assets/pdf/nitsche.pdf), Michael Nitsche, MIT Press, 2013.
 
-#### Lab - 04/05
+#### Lab - 03/29
 
 * Work on projects.
 
-#### Homework (due 04/10)
+#### Homework (due 04/03)
 
 * Pick a sound effect that you really like, from a movie, from real life, from a radio show, from a game. Upload it to [vocaroo](http://vocaroo.com/?upload) and blog about it.
 * Blog about your progress on your project.
@@ -213,24 +213,24 @@
 ---
 
 ### Week 10
-#### Lecture  - 04/10 - Sound Design / Alpha
+#### Lecture  - 04/03 - Sound Design / Alpha
 
 * [Implications of Interactivity: What Does it Mean for
 Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/collins.pdf), Karen Collins, The Oxford Handbook of New Audiovisual Aesthetics, 2013.
 
-#### Lab - 04/12
+#### Lab - 04/05
 
 * Sound editing in Audacity.
 * Advanced sound design in Unity.
 
-#### Homework (due 04/17)
+#### Homework (due 04/10)
 
 * Blog about your project updates.
 
 ---
 
 ### Week 11
-#### Lecture - 04/17 - Dramaturgy / Lighting
+#### Lecture - 04/10 - Dramaturgy / Lighting
 
 * [Theater & Technology](https://www.theguardian.com/stage/theatreblog/2008/apr/17/theatretechnology), Lyn Gardner, 2008.
 * [Why Theater Should Embrace New Technology](https://www.theguardian.com/stage/theatreblog/2010/mar/23/stage-theatre-digital-technology-ished), Lyn Gardner, 2010.
@@ -238,12 +238,12 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 * [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
 * [The Significance of Plot Without Conflict](http://stilleatingoranges.tumblr.com/post/25153960313/the-significance-of-plot-without-conflict), Still Eating Oranges, 2012.
 
-#### Lab - 04/19
+#### Lab - 04/12
 
 * Work on projects.
 * Shaders in Unity.
 
-#### Homework (due 04/25)
+#### Homework (due 04/17)
 
 * User-test your project with at least three different people and write up the results.
 * Include a least of all the bugs/features you will work on in order of priority.
@@ -251,17 +251,17 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 ---
 
 ### Week 12
-#### Lecture  - 04/24 - Milestones / Beta
+#### Lecture  - 04/17 - Milestones / Beta
 
 * Discuss the results of your user-testing.
 * Work session.
 
-#### Lab - 04/26
+#### Lab - 04/19
 
 * Additional user-testing session.
 * Work session.
 
-#### Homework (due 05/01)
+#### Homework (due 04/24)
 
 * Answer the following questions on your blog:
 * * What makes **VR** different from the other mediums you've worked with?
@@ -271,23 +271,23 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 ---
 
 ### Week 13
-#### Lecture  - 05/01 - Media
+#### Lecture  - 04/24 - Media
 
 * [Amusing Ourselves to Death](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/postman.pdf), Neil Postman, Penguin Books , 1985, Part I. The Medium is the Metaphor.
 * [Can VR Bridge the Culture Gap & Counter Cultural Indoctrination?](http://voicesofvr.com/473-can-vr-bridge-the-culture-gap-counter-cultural-indoctrination/), Brian Sharp, voicesofvr.com, 2016.
 
-#### Lab - 05/03
+#### Lab - 04/26
 
 * Work on your project, starting with the feedback from playtesting.
 
 ---
 
 ### Week 14
-### Lecture - 05/08 - Finals
+### Lecture - 05/01 - Finals
 
 * Final project presentations.
 
-#### Lab - 05/10
+#### Lab - 05/03
 
 * Documentation session.
 * Class wrap-up.

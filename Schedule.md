@@ -169,7 +169,7 @@
 ### Spring Break - 03/15
 
 #### Reading
-* Invisible Cities, Italo Calvino.
+* **Invisible Cities**, Italo Calvino.
 
 #### Homework (due 03/20)
 * Read your classmates' design documents.
@@ -232,9 +232,6 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 ### Week 11
 #### Lecture - 04/10 - Dramaturgy / Lighting
 
-* [Theater & Technology](https://www.theguardian.com/stage/theatreblog/2008/apr/17/theatretechnology), Lyn Gardner, 2008.
-* [Why Theater Should Embrace New Technology](https://www.theguardian.com/stage/theatreblog/2010/mar/23/stage-theatre-digital-technology-ished), Lyn Gardner, 2010.
-* [Building A Better Response: On the Tenuous Relationship Between Theater and Technology](https://lareviewofbooks.org/article/matthew-gray-explores-historically-distrustful-relationship-theater-technology/), Matt Gray, 2014.
 * [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
 * [The Significance of Plot Without Conflict](http://stilleatingoranges.tumblr.com/post/25153960313/the-significance-of-plot-without-conflict), Still Eating Oranges, 2012.
 

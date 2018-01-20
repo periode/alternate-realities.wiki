@@ -44,7 +44,7 @@
 #### Lecture  - 01/30 - Environment
 
 * [Responsive Environments](https://github.com/periode/alternate-realities/tree/master/assets/pdf/krueger.pdf), Myron Krueger, University of Wisconsin, 1977.
-* Hamlet On The Holodeck, Janet Murray, MIT Press, 1998, Chap. 3 & 4 (up to, but not including *Structuring Collective Participation with Roles*).
+* [Hamlet On The Holodeck](https://github.com/periode/alternate-realities/tree/master/assets/pdf/murray.pdf), Janet Murray, MIT Press, 1998, Chap. 3.
 
 #### Homework (due 02/01)
 

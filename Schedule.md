@@ -80,8 +80,8 @@
 #### Lab - 02/08
 
 * Interaction
-* * Mouse and Keyboard Events
 * * Raycasting
+* Work Session
 
 #### Homework (due 02/13)
 
@@ -183,6 +183,9 @@
 * [Lessons from Building Social Experiences in VR](https://code.facebook.com/posts/1749617585290346/lessons-from-building-social-experiences-in-vr/), Michael Booth, 2016.
 * [On Face-Work: An Analysis of Ritual Elements in Social Interactions](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/goffman.pdf) in Interaction Ritual, Erving Goffman, Pantheon Books, 2003.
 * [Why VR Isn’t Going to Further Isolate Us Like Your Parents Think It Will](https://virtualrealitypop.com/why-vr-isnt-going-to-further-isolate-us-like-your-parents-think-it-will-4a0fae73f707#.m0ieytwex), Shawn Kilmer, 2016.
+
+#### Homework (due 03/22)
+* With your group, come up with the [Production document](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/production_document.pdf)for your project
 
 #### Lab - 03/22
 

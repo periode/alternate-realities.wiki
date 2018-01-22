@@ -17,7 +17,7 @@
 
 **[Installation Notes](https://github.com/periode/alternate-realities/wiki/Installation)** | Notes on getting started with GoogleVR.
 
-**[VR Lab Guidelines](https://docs.google.com/document/d/1GkH3MGEMJdl47khqpU9mf1AVGFw-F9xjz0W5cHwsUqQ/edit?usp=sharing)
+**[VR Studio Guidelines](https://docs.google.com/document/d/1GkH3MGEMJdl47khqpU9mf1AVGFw-F9xjz0W5cHwsUqQ/edit?usp=sharing)** | Steps to respect the VR Station.
 
 **[Vive Notes](https://github.com/periode/alternate-realities/wiki/Vive)** | Notes on how to work with the Vive.
 

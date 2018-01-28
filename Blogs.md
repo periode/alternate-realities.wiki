@@ -7,6 +7,7 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * [Pierre](your-url-here)
 * [Ale](https://sisoyunrobot.tumblr.com/)
 * [Ali](http://alialrahma.com)
+* [Nav](https://wp.nyu.edu/navisnotreal/)
 
 
 #### Spring 2017

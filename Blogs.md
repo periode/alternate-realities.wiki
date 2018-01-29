@@ -12,6 +12,7 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * Mateo: [Insta](https://www.instagram.com/explore/tags/im_altrealities/) + [GitHub](https://github.com/mjm973/AltRealities)
 * [Miha](https://mesh-renderer.tumblr.com/)
 * [Karen](https://www.instagram.com/explore/tags/k_im_ar/)
+* [Ming](http://weepingfiregoatee.tumblr.com/)
 
 #### Spring 2017
 

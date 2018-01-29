@@ -8,6 +8,7 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * [Ale](https://sisoyunrobot.tumblr.com/)
 * [Ali](http://alialrahma.com)
 * [Nav](https://wp.nyu.edu/navisnotreal/)
+* [Manas](http://mp4083.nyuad.im/VR%20Blog/blog.html)
 
 
 #### Spring 2017

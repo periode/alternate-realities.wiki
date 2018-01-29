@@ -9,6 +9,7 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * [Ali](http://alialrahma.com)
 * [Nav](https://wp.nyu.edu/navisnotreal/)
 * [Manas](http://mp4083.nyuad.im/VR%20Blog/blog.html)
+* Mateo: [Insta](https://www.instagram.com/explore/tags/im_altrealities/) + [GitHub](https://github.com/mjm973/AltRealities)
 
 
 #### Spring 2017

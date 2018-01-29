@@ -13,6 +13,7 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * [Miha](https://mesh-renderer.tumblr.com/)
 * [Karen](https://www.instagram.com/explore/tags/k_im_ar/)
 * [Ming](http://weepingfiregoatee.tumblr.com/)
+* [Shantanu](http://sirdollarsb.tumblr.com)
 
 #### Spring 2017
 

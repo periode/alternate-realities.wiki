@@ -10,6 +10,7 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * [Nav](https://wp.nyu.edu/navisnotreal/)
 * [Manas](http://mp4083.nyuad.im/VR%20Blog/blog.html)
 * Mateo: [Insta](https://www.instagram.com/explore/tags/im_altrealities/) + [GitHub](https://github.com/mjm973/AltRealities)
+* [Miha](https://mesh-renderer.tumblr.com/)
 
 
 #### Spring 2017

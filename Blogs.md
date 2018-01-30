@@ -14,7 +14,7 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * [Karen](https://www.instagram.com/explore/tags/k_im_ar/)
 * [Ming](http://weepingfiregoatee.tumblr.com/)
 * [Shantanu](http://sirdollarsb.tumblr.com)
-* [Peter] (https://github.com/Seongun/alternate-realities/blob/master/BlogPosts.md)
+* [Peter](https://github.com/Seongun/alternate-realities/blob/master/BlogPosts.md)
 #### Spring 2017
 
 * [Alexandru Grigoras](https://grigoras-alexandru.ga/blog)

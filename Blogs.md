@@ -15,7 +15,7 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * [Ming](http://weepingfiregoatee.tumblr.com/)
 * [Shantanu](http://sirdollarsb.tumblr.com)
 * [Peter](https://github.com/Seongun/alternate-realities/blob/master/BlogPosts.md)
-* [Alia] (https://aliasaltreality.tumblr.com/)
+* [Alia](https://aliasaltreality.tumblr.com/)
 
 #### Spring 2017
 

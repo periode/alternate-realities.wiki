@@ -16,6 +16,7 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * [Shantanu](http://sirdollarsb.tumblr.com)
 * [Peter](https://github.com/Seongun/alternate-realities/blob/master/BlogPosts.md)
 * [Alia](https://aliasaltreality.tumblr.com/)
+* [Grace] (https://wp.nyu.edu/argrace/)
 
 #### Spring 2017
 

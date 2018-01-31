@@ -49,7 +49,7 @@
 #### Homework (due 02/01)
 
 * Blog about a concept you want to explore for your first project.
-* Read something about Unity Physics.
+* Read [Unity Colliders](https://docs.unity3d.com/Manual/CollidersOverview.html) and [Unity Rigidbodies](https://docs.unity3d.com/Manual/RigidbodiesOverview.html)
 
 #### Lab - 02/01
 
@@ -61,6 +61,8 @@
 * * Colliders
 * * Triggers
 * * Rigidbodies
+* Interaction
+* * Raycasting
 
 #### Homework (due 02/06)
 
@@ -79,8 +81,6 @@
 
 #### Lab - 02/08
 
-* Interaction
-* * Raycasting
 * Work Session
 
 #### Homework (due 02/13)

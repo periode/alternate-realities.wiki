@@ -18,6 +18,7 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * [Alia](https://aliasaltreality.tumblr.com/)
 * [Grace](https://wp.nyu.edu/argrace/)
 * [Tavius](https://digital-space.tumblr.com/)
+* [Faizan](https://sfhz.tumblr.com/)
 
 #### Spring 2017
 

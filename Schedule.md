@@ -115,7 +115,6 @@
 
 * [The Humane Representation of Thought](https://vimeo.com/115154289), Brett Victor, worrydream.com, 2014.
 * [What would a 3D operating System look like?](http://blog.leapmotion.com/truly-3d-operating-system-look-like/), Jody Medich, leapmotion.com, 2015.
-* [Imagining the Future of VR filmmaking at Google](https://www.technologyreview.com/s/603468/imagining-the-future-of-vr-at-google/), Jessica Brillhardt, MIT Technology Review, 2017.
 
 #### Lab - 02/22
 
@@ -153,6 +152,7 @@
 ### Week 7
 #### Lecture - 03/06 - Guest Lectures
 
+* [Imagining the Future of VR filmmaking at Google](https://www.technologyreview.com/s/603468/imagining-the-future-of-vr-at-google/), Jessica Brillhardt, MIT Technology Review, 2017.
 * Pascuale
 * Milla
 

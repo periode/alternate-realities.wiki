@@ -4,6 +4,9 @@
 * [Unity Official Tutorials](https://unity3d.com/learn/tutorials/topics/interface-essentials)
 * [Basic Scripting in C#](https://code.tutsplus.com/tutorials/introduction-to-unity3d--mobile-10752)
 
+### Git
+* [Git Tutorial](https://try.github.io)
+* [Git Slides](https://docs.google.com/presentation/d/1BGf5S_FZ8KJFNnrS7cfdT5Rt0jZt3R5mMCSUmPVCRdA/edit?usp=sharing)
 
 ### UX
 

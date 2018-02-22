@@ -204,6 +204,8 @@
 
 * [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
 * [Architectural Approaches](https://github.com/periode/alternate-realities/tree/master/assets/pdf/nitsche.pdf), Michael Nitsche, MIT Press, 2013.
+* [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
+* [The Significance of Plot Without Conflict](http://stilleatingoranges.tumblr.com/post/25153960313/the-significance-of-plot-without-conflict), Still Eating Oranges, 2012.
 
 #### Lab - 03/29
 
@@ -219,6 +221,7 @@
 ### Week 10
 #### Lecture  - 04/03 - Sound Design / Alpha
 
+* **Guest Lecture by Prof. Matteo Marciano**
 * [Implications of Interactivity: What Does it Mean for
 Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/collins.pdf), Karen Collins, The Oxford Handbook of New Audiovisual Aesthetics, 2013.
 
@@ -234,10 +237,9 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 ---
 
 ### Week 11
-#### Lecture - 04/10 - Dramaturgy / Lighting
+#### Lecture - 04/10 - User-testing
 
-* [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
-* [The Significance of Plot Without Conflict](http://stilleatingoranges.tumblr.com/post/25153960313/the-significance-of-plot-without-conflict), Still Eating Oranges, 2012.
+* 
 
 #### Lab - 04/12
 

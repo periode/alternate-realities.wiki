@@ -1,5 +1,6 @@
 ### Unity
 
+* [VRTK Documentation](https://vrtoolkit.readme.io/docs/getting-started)
 * [TiltBrush SDK](https://github.com/googlevr/tilt-brush-toolkit)
 * [Unity Official Tutorials](https://unity3d.com/learn/tutorials/topics/interface-essentials)
 * [Basic Scripting in C#](https://code.tutsplus.com/tutorials/introduction-to-unity3d--mobile-10752)

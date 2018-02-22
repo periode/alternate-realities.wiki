@@ -119,15 +119,16 @@
 #### Lab - 02/22
 
 * Unity UI system.
+* Work Session.
 
 #### Homework (due 02/27)
 
 * Read [The Library of Babel](https://libraryofbabel.info/borges/borgeslibraryofbabelirby.pdf), Jose-Luis Borges.
-* Implement a simple UI system using the touchpad of the Vive Controller to navigate the Babel dataset. Think about the following elements:
-* * how do you represent the value you control?
-* * how do you allow your user to navigate an information space?
-* * where does the user exist in relation to the interface?
-* Install the Photon Unity Networking Package from the Asset Store.
+* Using [VRTK](https://vrtoolkit.readme.io/docs/), implement a simple UI system using the Vive Controller to navigate an annex of the virtual library of Babel. Requirements:
+* * Have at least one world space UI.
+* * Have at least one relative space UI.
+* * Have at least one book that you can grab.
+* * Have at least on way to teleport.
 
 ---
 

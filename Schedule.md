@@ -6,7 +6,7 @@
 * [Week 5](#week-5) - User Interface
 * [Week 6](#week-6) - Networking I
 * [Week 7](#week-7) - Guest Lectures - **Project Due** - Design Document
-* [Spring Break](#spring-break---0313)
+* [Spring Break](#spring-break--03-15)
 * [Week 8](#week-8) - Networking II
 * [Week 9](#week-9) - Spatial Fiction
 * [Week 10](#week-10) - Sound Design
@@ -173,7 +173,7 @@
 
 #### Homework (due 03/20)
 * Read your classmates' design documents.
-* Send me a list of two projects you would like to work on (including your own!) and two people you would like to work with.
+* Send me a list of two projects you would like to work on (possibly including your own!) and two people you would like to work with.
 
 ---
 
@@ -185,11 +185,15 @@
 * [Why VR Isn’t Going to Further Isolate Us Like Your Parents Think It Will](https://virtualrealitypop.com/why-vr-isnt-going-to-further-isolate-us-like-your-parents-think-it-will-4a0fae73f707#.m0ieytwex), Shawn Kilmer, 2016.
 
 #### Homework (due 03/22)
-* With your group, come up with the [Production document](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/production_document.pdf)for your project
+* With your group, come up with the [Production document](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/production_document.pdf) for your project
 
 #### Lab - 03/22
 
 * Photon Unity Networking pt. 2
+
+#### Workshop - 03/25 - **MANDATORY**
+
+* Nick and Ming are going to be demonstrating the platform they've worked on so far which allows you to have multiplayer experiences with the HTC Vive. 6pm in C3-155.
 
 #### Homework (due 03/27)
 
@@ -199,7 +203,7 @@
 ---
 
 ### Week 9
-#### Lecture  - 03/27 - Spatial Fiction
+#### Lecture  - 03/27 - Spatial Fiction / Recap
 
 * [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
 * [Architectural Approaches](https://github.com/periode/alternate-realities/tree/master/assets/pdf/nitsche.pdf), Michael Nitsche, MIT Press, 2013.
@@ -208,6 +212,7 @@
 
 #### Lab - 03/29
 
+* Progress update.
 * Work on projects.
 
 #### Homework (due 04/03)
@@ -236,14 +241,14 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 ---
 
 ### Week 11
-#### Lecture - 04/10 - User-testing
+#### Lecture - 04/10 - User-testing and shaders
 
 * 
 
 #### Lab - 04/12
 
+* Progress update.
 * Work on projects.
-* Shaders in Unity.
 
 #### Homework (due 04/17)
 
@@ -255,12 +260,11 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 ### Week 12
 #### Lecture  - 04/17 - Milestones / Beta
 
-* Discuss the results of your user-testing.
-* Work session.
+* Public user-testing.
 
 #### Lab - 04/19
 
-* Additional user-testing session.
+* Progress update.
 * Work session.
 
 #### Homework (due 04/24)
@@ -280,7 +284,8 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 #### Lab - 04/26
 
-* Work on your project, starting with the feedback from playtesting.
+* Progress update.
+* Work session.
 
 ---
 

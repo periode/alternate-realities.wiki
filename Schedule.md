@@ -133,7 +133,7 @@
 ---
 
 ### Week 6
-#### Lecture  - 02/27 - Networking I
+#### Lecture  - 02/27 - User-testing / Networking I
 
 * [Introduction](https://doc.photonengine.com/en-us/pun/current/getting-started/pun-intro), Photon Unity Networking.
 * [Initial Setup](https://doc.photonengine.com/en-us/pun/current/getting-started/initial-setup), Photon Unity Networking.
@@ -146,6 +146,7 @@
 
 #### Homework (due 03/06)
 
+* Post the result of **3** different user-tests per group. Separate between users so that you make clear what you've learned from each of them and what was redundant.
 * Prepare your [Project #2 - Motion Design](https://github.com/periode/alternate-realities/wiki/Projects.html) presentations.
 
 ---

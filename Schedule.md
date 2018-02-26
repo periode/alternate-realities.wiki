@@ -153,9 +153,8 @@
 ### Week 7
 #### Lecture - 03/06 - Guest Lectures
 
-* [Imagining the Future of VR filmmaking at Google](https://www.technologyreview.com/s/603468/imagining-the-future-of-vr-at-google/), Jessica Brillhardt, MIT Technology Review, 2017.
-* Pascuale
-* Milla
+* [Pascual Sisto](http://pascualsisto.com/)
+* [Milica Zec and Winslow Porter](http://newreality.co/)
 
 #### Lab - 03/08
 
@@ -182,7 +181,7 @@
 #### Lecture  - 03/20 - Networking II
 
 * [Lessons from Building Social Experiences in VR](https://code.facebook.com/posts/1749617585290346/lessons-from-building-social-experiences-in-vr/), Michael Booth, 2016.
-* [On Face-Work: An Analysis of Ritual Elements in Social Interactions](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/goffman.pdf) in Interaction Ritual, Erving Goffman, Pantheon Books, 2003.
+* [Is There Love in the Telematic Embrace?](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/ascott.pdf), Roy Ascott, Essay, 1990.
 * [Why VR Isn’t Going to Further Isolate Us Like Your Parents Think It Will](https://virtualrealitypop.com/why-vr-isnt-going-to-further-isolate-us-like-your-parents-think-it-will-4a0fae73f707#.m0ieytwex), Shawn Kilmer, 2016.
 
 #### Homework (due 03/22)

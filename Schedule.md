@@ -207,7 +207,6 @@
 
 * [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
 * [Architectural Approaches](https://github.com/periode/alternate-realities/tree/master/assets/pdf/nitsche.pdf), Michael Nitsche, MIT Press, 2013.
-* [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
 * [The Significance of Plot Without Conflict](http://stilleatingoranges.tumblr.com/post/25153960313/the-significance-of-plot-without-conflict), Still Eating Oranges, 2012.
 
 #### Lab - 03/29
@@ -236,14 +235,14 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 #### Homework (due 04/10)
 
-* Blog about your project updates.
+* Take a picture (yourself or find it online) of a place with a particular lighting. Analyze the lighting and the atmosphere it creates in terms of source(s) of light(s), color, intensity, shadows, and shape.
 
 ---
 
 ### Week 11
-#### Lecture - 04/10 - User-testing and shaders
+#### Lecture - 04/10 - Light
 
-* 
+* [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
 
 #### Lab - 04/12
 
@@ -253,7 +252,7 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 #### Homework (due 04/17)
 
 * User-test your project with at least three different people and write up the results.
-* Include a least of all the bugs/features you will work on in order of priority.
+* Post about the issues you've found on your blog and address them before next Tuesday.
 
 ---
 

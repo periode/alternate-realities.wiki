@@ -7,6 +7,7 @@
 * * At least three representative **screenshots** of your project.
 * * A text file named *description.txt* describing **the concept** behind the project.
 * * A text file named *instructions.txt* describing **the input** scheme and the expected behaviour of the project.
+* * A text file named *user-test.txt* describing the result of user-testing. It should include, for each test, the state of the project when you tested it, the profile of the user (familiar vs. experienced), the assumptions that you tested (overall design decision or specific mechanics/interactions), and the conclusions you drew from the testing as well as the concrete steps you took as a result.
 * **For group projects**, only one of the group members needs to upload the files. Decide on who will do so and mention it in *instructions.txt*.
 
 

@@ -6,7 +6,7 @@ Please edit this document, by clicking the edit button at the top right corner, 
 
 * [Pierre](your-url-here)
 * [Ale](https://sisoyunrobot.tumblr.com/)
-* [Ali](http://alialrahma.com)
+* [Ali](http://alialrahma.com/blog/blog.html)
 * [Nav](https://wp.nyu.edu/navisnotreal/)
 * [Manas](http://mp4083.nyuad.im/VR%20Blog/blog.html)
 * Mateo: [Insta](https://www.instagram.com/explore/tags/im_altrealities/) + [GitHub](https://github.com/mjm973/AltRealities)

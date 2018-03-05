@@ -190,10 +190,7 @@
 #### Lab - 03/22
 
 * Photon Unity Networking pt. 2
-
-#### Workshop - 03/25 - **MANDATORY**
-
-* Nick and Ming are going to be demonstrating the platform they've worked on so far which allows you to have multiplayer experiences with the HTC Vive. 6pm in C3-155.
+* Nick and Ming are going to be demonstrating the platform they've worked on so far which allows you to have multiplayer experiences with the HTC Vive.
 
 #### Homework (due 03/27)
 
@@ -232,6 +229,7 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 * Sound editing in Audacity.
 * Advanced sound design in Unity.
+* **Milestone Alpha**
 
 #### Homework (due 04/10)
 

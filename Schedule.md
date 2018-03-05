@@ -160,7 +160,6 @@
 #### Lab - 03/08
 
 * Project presentations and guest critique.
-* [The Anatomy of a Design Document](http://www.gamasutra.com/view/feature/131791/the_anatomy_of_a_design_document_.php?print=1), Tim Ryan, gamasutra.com, 1999.
 
 ---
 
@@ -173,20 +172,20 @@
 * **Invisible Cities**, Italo Calvino.
 
 #### Homework (due 03/20)
-* Read your classmates' design documents.
+* Read your classmates' project proposals.
 * Send me a list of two projects you would like to work on (possibly including your own!) and two people you would like to work with.
 
 ---
 
 ### Week 8
-#### Lecture  - 03/20 - Networking II / Assigning groups.
+#### Lecture  - 03/20 - Networking II / Production document.
 
 * [Lessons from Building Social Experiences in VR](https://code.facebook.com/posts/1749617585290346/lessons-from-building-social-experiences-in-vr/), Michael Booth, 2016.
 * [Is There Love in the Telematic Embrace?](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/ascott.pdf), Roy Ascott, Essay, 1990.
 * [Why VR Isn’t Going to Further Isolate Us Like Your Parents Think It Will](https://virtualrealitypop.com/why-vr-isnt-going-to-further-isolate-us-like-your-parents-think-it-will-4a0fae73f707#.m0ieytwex), Shawn Kilmer, 2016.
 
 #### Homework (due 03/22)
-* With your group, come up with the [Production document](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/production_document.pdf) for your project
+* With your group, come up with the [Production document](https://github.com/pierredepaz/alternate-realities/tree/master/assets/production_document.md) for your project
 
 #### Lab - 03/22
 

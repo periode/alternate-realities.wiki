@@ -165,7 +165,7 @@
 ---
 
 #### Homework (due 03/13)
-* Write-up individual design documents for your next project and upload them to your github folder.
+* Write-up a project proposal (at least 300 words, including the environment, the interactions, the collaboration and the story) and post it on your blog.
 
 ### Spring Break - 03/15
 
@@ -179,7 +179,7 @@
 ---
 
 ### Week 8
-#### Lecture  - 03/20 - Networking II
+#### Lecture  - 03/20 - Networking II / Assigning groups.
 
 * [Lessons from Building Social Experiences in VR](https://code.facebook.com/posts/1749617585290346/lessons-from-building-social-experiences-in-vr/), Michael Booth, 2016.
 * [Is There Love in the Telematic Embrace?](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/ascott.pdf), Roy Ascott, Essay, 1990.

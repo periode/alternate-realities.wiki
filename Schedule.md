@@ -164,7 +164,7 @@
 ---
 
 #### Homework (due 03/13)
-* Write-up a project proposal (at least 300 words, including the environment, the interactions, the collaboration and the story) and post it on your blog.
+* Write-up a project proposal (at least 200 words, including the environment, the interactions, the collaboration and the story) and post it on your blog.
 
 ### Spring Break - 03/15
 

@@ -185,17 +185,18 @@
 * [Why VR Isn’t Going to Further Isolate Us Like Your Parents Think It Will](https://virtualrealitypop.com/why-vr-isnt-going-to-further-isolate-us-like-your-parents-think-it-will-4a0fae73f707#.m0ieytwex), Shawn Kilmer, 2016.
 
 #### Homework (due 03/22)
-* With your group, come up with the [Production document](https://github.com/pierredepaz/alternate-realities/tree/master/assets/production_document.md) for your project
+* With your group, come up with the [Project proposal](https://github.com/pierredepaz/alternate-realities/tree/master/assets/project_proposal.md) for your project
 
 #### Lab - 03/22
 
 * Photon Unity Networking pt. 2
 * Nick and Ming are going to be demonstrating the platform they've worked on so far which allows you to have multiplayer experiences with the HTC Vive.
+* Present your project ideas and write your [Technical specifications](https://github.com/pierredepaz/alternate-realities/tree/master/assets/technical_specifications.md)
 
 #### Homework (due 03/27)
 
 * Blog about a particular city that you liked in *Invisible Cities* and why. Focus on the spatial layout and how inhabitants are influenced/represented by its geography.
-* Implement a simple networked environment using Photon, allowing for a Spectator Mode if using a non-VR device.
+* Implement a simple networked environment using Photon, in which two users in VR trigger *something* when their controllers touch.
 
 ---
 

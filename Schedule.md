@@ -184,14 +184,10 @@
 * [Is There Love in the Telematic Embrace?](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/ascott.pdf), Roy Ascott, Essay, 1990.
 * [Why VR Isn’t Going to Further Isolate Us Like Your Parents Think It Will](https://virtualrealitypop.com/why-vr-isnt-going-to-further-isolate-us-like-your-parents-think-it-will-4a0fae73f707#.m0ieytwex), Shawn Kilmer, 2016.
 
-#### Homework (due 03/22)
-* With your group, come up with the [Project proposal](https://github.com/pierredepaz/alternate-realities/tree/master/assets/project_proposal.md) for your project
-
 #### Lab - 03/22
 
 * Photon Unity Networking pt. 2
 * Nick and Ming are going to be demonstrating the platform they've worked on so far which allows you to have multiplayer experiences with the HTC Vive.
-* Present your project ideas and write your [Technical specifications](https://github.com/pierredepaz/alternate-realities/tree/master/assets/technical_specifications.md)
 
 #### Homework (due 03/27)
 
@@ -206,6 +202,11 @@
 * [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
 * [Architectural Approaches](https://github.com/periode/alternate-realities/tree/master/assets/pdf/nitsche.pdf), Michael Nitsche, MIT Press, 2013.
 * [The Significance of Plot Without Conflict](http://stilleatingoranges.tumblr.com/post/25153960313/the-significance-of-plot-without-conflict), Still Eating Oranges, 2012.
+
+#### Homework (due 03/29)
+* With your group, come up with your [Project proposal](https://github.com/pierredepaz/alternate-realities/tree/master/assets/project_proposal.md) and your [Technical specifications](https://github.com/pierredepaz/alternate-realities/tree/master/assets/technical_specifications.md)
+* Create a GitHub repository for the project and upload both documents to it.
+
 
 #### Lab - 03/29
 

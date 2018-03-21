@@ -187,7 +187,9 @@
 #### Lab - 03/22
 
 * Photon Unity Networking pt. 2
-* Nick and Ming are going to be demonstrating the platform they've worked on so far which allows you to have multiplayer experiences with the HTC Vive.
+* Physics Joints
+* Timeline
+* Scene Manager
 
 #### Homework (due 03/27)
 
@@ -210,12 +212,12 @@
 
 #### Lab - 03/29
 
-* Progress update.
-* Work on projects.
+* Present your projects proposals
+* Multiplayer VR
 
 #### Homework (due 04/03)
 
-* Pick a sound effect that you really like, from a movie, from real life, from a radio show, from a game. Upload it to [vocaroo](http://vocaroo.com/?upload) and blog about it.
+* Pick a sound effect that you particularly like, from a movie, from real life, from a radio show, from a game. Upload it to [vocaroo](http://vocaroo.com/?upload) and blog about it.
 * Blog about your progress on your project.
 
 ---
@@ -243,6 +245,8 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 #### Lecture - 04/10 - Light
 
 * [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
+* Shaders
+* Profiling
 
 #### Lab - 04/12
 

@@ -194,14 +194,14 @@
 #### Homework (due 03/27)
 
 * Blog about a particular city that you liked in *Invisible Cities* and why. Focus on the spatial layout and how inhabitants are influenced/represented by its geography.
-* Implement a simple networked environment using Photon, in which two users in VR trigger *something* when their controllers touch.
+* Implement a simple, non-VR networked prototype using Photon, featuring the main interaction of your final project.
 
 ---
 
 ### Week 9
 #### Lecture  - 03/27 - Spatial Fiction / Recap
 
-* [Game Design as Narrative Architecture](http://web.mit.edu/21fms/People/henry3/games&narrative.html), Henry Jenkins, 2004.
+* [Game Design as Narrative Architecture](http://www.electronicbookreview.com/thread/firstperson/lazzi-fair), Henry Jenkins, 2004.
 * [Architectural Approaches](https://github.com/periode/alternate-realities/tree/master/assets/pdf/nitsche.pdf), Michael Nitsche, MIT Press, 2013.
 * [The Significance of Plot Without Conflict](http://stilleatingoranges.tumblr.com/post/25153960313/the-significance-of-plot-without-conflict), Still Eating Oranges, 2012.
 

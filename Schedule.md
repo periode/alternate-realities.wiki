@@ -201,7 +201,6 @@
 ### Week 9
 #### Lecture  - 03/27 - Spatial Fiction / Recap
 
-* [Game Design as Narrative Architecture](http://www.electronicbookreview.com/thread/firstperson/lazzi-fair), Henry Jenkins, 2004.
 * [Architectural Approaches](https://github.com/periode/alternate-realities/tree/master/assets/pdf/nitsche.pdf), Michael Nitsche, MIT Press, 2013.
 * [The Significance of Plot Without Conflict](http://stilleatingoranges.tumblr.com/post/25153960313/the-significance-of-plot-without-conflict), Still Eating Oranges, 2012.
 

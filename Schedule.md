@@ -9,9 +9,9 @@
 * [Spring Break](#spring-break--03-15)
 * [Week 8](#week-8) - Networking II
 * [Week 9](#week-9) - Spatial Fiction
-* [Week 10](#week-10) - Sound Design
-* [Week 11](#week-11) - Lighting
-* [Week 12](#week-12) - Milestones
+* [Week 10](#week-10) - Lighting
+* [Week 11](#week-11) - Sound Design
+* [Week 12](#week-12) - User-testing
 * [Week 13](#week-13) - Virtual Media
 * [Week 14](#week-14) - Final Presentations **IM Show**
 
@@ -208,21 +208,38 @@
 * With your group, come up with your [Project proposal](https://github.com/pierredepaz/alternate-realities/tree/master/assets/project_proposal.md) and your [Technical specifications](https://github.com/pierredepaz/alternate-realities/tree/master/assets/technical_specifications.md)
 * Create a GitHub repository for the project and upload both documents to it.
 
-
 #### Lab - 03/29
 
 * Present your projects proposals
-* Multiplayer VR
+* [Multiplayer VR](https://github.com/nyuad-im/alternate-platform)
 
 #### Homework (due 04/03)
+
+* Take a picture (yourself or find it online) of a place with a particular lighting. Analyze the lighting and the atmosphere it creates in terms of source(s) of light(s), color, intensity, shadows, and shape.
+
+---
+
+### Week 10
+#### Lecture  - 04/03 - Light
+
+* [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
+* Shaders
+* Unity Lighting
+
+#### Lab - 04/12
+
+* Progress update.
+* Work on projects.
+
+#### Homework (due 04/10)
 
 * Pick a sound effect that you particularly like, from a movie, from real life, from a radio show, from a game. Upload it to [vocaroo](http://vocaroo.com/?upload) and blog about it.
 * Blog about your progress on your project.
 
 ---
 
-### Week 10
-#### Lecture  - 04/03 - Sound Design / Alpha
+### Week 11
+#### Lecture - 04/10 - Sound Design
 
 * **Guest Lecture by Prof. Matteo Marciano**
 * [Implications of Interactivity: What Does it Mean for
@@ -232,25 +249,6 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 * Sound editing in Audacity.
 * Advanced sound design in Unity.
-* **Milestone Alpha**
-
-#### Homework (due 04/10)
-
-* Take a picture (yourself or find it online) of a place with a particular lighting. Analyze the lighting and the atmosphere it creates in terms of source(s) of light(s), color, intensity, shadows, and shape.
-
----
-
-### Week 11
-#### Lecture - 04/10 - Light
-
-* [The Scenography of Kentucky Route Zero](https://www.youtube.com/watch?v=nh_o8JEmVdw),Tamas Kemenczy, GDC 2014, 2014.
-* Shaders
-* Profiling
-
-#### Lab - 04/12
-
-* Progress update.
-* Work on projects.
 
 #### Homework (due 04/17)
 
@@ -260,14 +258,14 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 ---
 
 ### Week 12
-#### Lecture  - 04/17 - Milestones / Beta
+#### Lecture  - 04/17 - User-testing
 
 * Public user-testing.
 
 #### Lab - 04/19
 
 * Progress update.
-* Work session.
+* Work session on the feedback gotten from user-testing.
 
 #### Homework (due 04/24)
 

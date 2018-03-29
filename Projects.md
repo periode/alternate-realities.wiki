@@ -1,3 +1,9 @@
+### Final Projects
+
+* Project 1
+* Project 2
+* etc.
+
 ### Project Submissions
 
 * Clone the repository to your computer.

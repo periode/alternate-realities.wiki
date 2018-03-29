@@ -19,7 +19,7 @@ Please edit this document, by clicking the edit button at the top right corner, 
 * [Grace](https://wp.nyu.edu/argrace/)
 * [Tavius](https://digital-space.tumblr.com/)
 * [Faizan](https://sfhz.tumblr.com/)
-* [Nate](https://batnatething.tumblr.com/)
+* [Nate](https://batnatethings.tumblr.com/)
 
 #### Spring 2017
 

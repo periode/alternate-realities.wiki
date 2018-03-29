@@ -1,6 +1,6 @@
 ### Final Projects
 
-* Project 1
+* [Avatar: The Last Air Bender](https://github.com/navyasuri/Elemelons) - Faizan, Navya, Tavius
 * Project 2
 * etc.
 

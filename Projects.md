@@ -4,6 +4,9 @@
 * [Hide and Seek](https://github.com/aletrejo/hidenseek) - Nate, Ale, Miha
    - [Project overview](https://github.com/aletrejo/hidenseek/wiki/Project-overview)
    - [Technical Specs](https://github.com/aletrejo/hidenseek/wiki/Technical-Specifications)
+* [Illuminated](https://github.com/mjm973/Illuminated) - Mateo, Ming, Shantanu
+   - [Project overview](https://github.com/mjm973/Illuminated/blob/master/project_proposal.md)
+   - [Technical Specs](https://github.com/mjm973/Illuminated/blob/master/technical_specifications.md)
 
 ### Project Submissions
 

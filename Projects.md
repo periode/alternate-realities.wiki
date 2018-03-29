@@ -2,7 +2,9 @@
 
 * [Avatar: The Last Air Bender](https://github.com/navyasuri/Elemelons) - Faizan, Navya, Tavius
 * Project 2
-* etc.
+* [Hide and Seek](https://github.com/aletrejo/hidenseek) - Nate, Ale, Miha
+   - [Project overview](https://github.com/aletrejo/hidenseek/wiki/Project-overview)
+   - [Technical Specs](https://github.com/aletrejo/hidenseek/wiki/Technical-Specifications)
 
 ### Project Submissions
 

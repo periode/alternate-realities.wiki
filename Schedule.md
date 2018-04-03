@@ -241,7 +241,7 @@
 ### Week 11
 #### Lecture - 04/10 - Sound Design
 
-* **Guest Lecture by Prof. Matteo Marciano**
+* **Guest Lecture by Prof. Matteo Marciano in room 112**
 * [Implications of Interactivity: What Does it Mean for
 Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realities/tree/master/assets/pdf/collins.pdf), Karen Collins, The Oxford Handbook of New Audiovisual Aesthetics, 2013.
 

@@ -1,5 +1,7 @@
 ### Final Projects
 * [Escape Reality](https://github.com/AliaElKattan/escaperoom/) - Peter, Alia, Ali, Manas
+   - [Project overview](https://github.com/AliaElKattan/escaperoom/blob/master/README.md)
+   - [Technical Specs](https://github.com/AliaElKattan/escaperoom/blob/master/Technical%20Overview.md)
 * [Avatar: The Last Air Bender](https://github.com/navyasuri/Elemelons) - Faizan, Navya, Tavius
 * [Hide and Seek](https://github.com/aletrejo/hidenseek) - Nate, Ale, Miha
    - [Project overview](https://github.com/aletrejo/hidenseek/wiki/Project-overview)

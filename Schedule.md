@@ -247,8 +247,7 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 
 #### Lab - 04/05
 
-* Sound editing in Audacity.
-* Advanced sound design in Unity.
+* Sound spatialization in Unity.
 
 #### Homework (due 04/17)
 

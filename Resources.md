@@ -4,6 +4,8 @@
 * [TiltBrush SDK](https://github.com/googlevr/tilt-brush-toolkit)
 * [Unity Official Tutorials](https://unity3d.com/learn/tutorials/topics/interface-essentials)
 * [Basic Scripting in C#](https://code.tutsplus.com/tutorials/introduction-to-unity3d--mobile-10752)
+* [Qlone - easy 3D scanning](https://www.qlone.pro/)
+* [ProBuilder - 3D modeling in Unity](http://www.procore3d.com/probuilder/)
 
 ### Git
 * [Git Tutorial](https://try.github.io)

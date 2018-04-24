@@ -4,7 +4,6 @@ Please edit this document, by clicking the edit button at the top right corner, 
 
 #### Spring 2018
 
-* [Pierre](your-url-here)
 * [Ale](https://sisoyunrobot.tumblr.com/)
 * [Ali](http://alialrahma.com/blog/blog.html)
 * [Nav](https://wp.nyu.edu/navisnotreal/)

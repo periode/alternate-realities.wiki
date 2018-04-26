@@ -54,10 +54,9 @@ When asked to present your work, your are expected to address the following poin
 
 ### Project 3: All Together
 
-* Create an environment with a strong theme and concept which can welcome multiple individuals (either another VR headset or a regular spectator)A
+* Create an environment with a strong theme and concept which can welcome multiple individuals (both in VR)
 * Create a set of interactions:
 * * Between a actor and the environment.
 * * Between multiple actors.
-* * Between a spectator and either the environment or an actor.
-* * Implement a simple UI system that allows actors to communicate.
-* Your project should be able to handle at least two actors and two spectators.
+* * Implement a simple system that allows actors to communicate.
+* Your project should be able to handle at least two actors.

@@ -291,9 +291,9 @@ Sound to be “Interactive”?](https://github.com/pierredepaz/alternate-realiti
 ### Week 14
 ### Lecture - 05/01 - Finals
 
-* Final project presentations.
+* Class wrap-up.
 
 #### Lab - 05/03
 
 * Documentation session.
-* Class wrap-up.
+* Final project presentations.

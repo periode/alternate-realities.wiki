@@ -1,6 +1,8 @@
 # Unity
 
-1. Download [Unity](https://unity3d.com/get-unity/download?ref=personal), version 2017.3 at the beginning of the 2018 Spring semester. Click on *Download Installer*. Once the installer is downloaded, open it. If you're on Linux, go at the bottom of [this page](https://forum.unity.com/threads/unity-on-linux-release-notes-and-known-issues.350256/page-2)
+1. Download [Unity Hub](https://unity3d.com/get-unity/download?ref=personal). The Unity Hub will help you manage your Unity versions.
+
+2. Once UnityHub is downloaded and installed, click on `Installs` on the left and **Add**. Add the version 2019.3 at the beginning of the 2020 Spring semester.
 
 2. When prompted which components you should install, *make sure to tick the platform you will develop for* (i.e. Android Build Support and/or iOS Build Support and/or Mac Build Support)
 
